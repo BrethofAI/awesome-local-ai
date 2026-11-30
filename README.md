@@ -76,7 +76,7 @@ or no local mode at all.
 
 Engines that load LLMs, vision models, and other neural networks for inference on your hardware.
 
-- **[ExLlamaV3](https://github.com/turboderp-org/exllamav3)** — 🆕 🐧 🪟 🔓 🆓 🐍  
+- **[ExLlamaV3](https://github.com/turboderp-org/exllamav3)** — 🐧 🪟 🔓 🆓 🐍  
   Fast quantised-LLM inference on consumer NVIDIA GPUs, with preliminary ROCm support for recent AMD GPUs (RDNA 3 and newer); successor to ExLlamaV2 (archived by its author). Serve it with [TabbyAPI](https://github.com/theroyallab/tabbyAPI).  
   <sub>★ 1.8k · v1.6.7 (2026-11-13)</sub>
 - **[Jan](https://jan.ai)** — 🐧 🪟 🍎 🔓 🆓 🟦  
@@ -90,7 +90,7 @@ Engines that load LLMs, vision models, and other neural networks for inference o
 - **[llama.cpp](https://github.com/ggml-org/llama.cpp)** — 🐧 🪟 🍎 🔓 🆓 ⚙️  
   Reference C++ implementation for running LLaMA-family and other transformer models with GGUF quantization. Powers most of the others in this section.  
   <sub>★ 135.2k · v1.0.0 (2026-11-13)</sub>
-- **[llamafile](https://github.com/mozilla-ai/llamafile)** — 🆕 🐧 🪟 🍎 🔓 🆓 ⚙️  
+- **[llamafile](https://github.com/mozilla-ai/llamafile)** — 🐧 🪟 🍎 🔓 🆓 ⚙️  
   Mozilla's one-file LLM: model and llama.cpp runtime in a single executable that runs on Linux, Windows and macOS without an install.  
   <sub>★ 26.6k · 0.10.6 (2026-09-15)</sub>
 - **[LM Studio](https://lmstudio.ai/download)** — 🐧 🪟 🍎 🔒 🆓 ⚙️  
@@ -134,19 +134,19 @@ GUI applications wrapping a local runtime in a chat interface.
 - **[Buzz](https://github.com/chidiwilliams/buzz)** — 🆕 🐧 🪟 🍎 🔓 🆓 🐍  
   Desktop app that transcribes and translates audio offline with Whisper (whisper.cpp with Vulkan, CUDA, Apple Silicon). Handles live microphone input, files and folders, speaker identification, and exports TXT/SRT/VTT. MIT.  
   <sub>★ 22.8k · v1.4.5 (2026-08-23)</sub>
-- **[Dictámelo](https://github.com/sarrazola/dictamelo)** — 🆕 🪟 🍎 🔓 🆓 💰 🦀  
+- **[Dictámelo](https://github.com/sarrazola/dictamelo)** — 🪟 🍎 🔓 🆓 💰 🦀  
   Hold-to-talk dictation into any text field, with local Whisper, Parakeet v3 and Canary models that work offline after one download, no account or API key. Cloud transcription and AI clean-up are optional extras, off the offline path.  
   <sub>★ 10 · v1.0.1 (2026-10-23)</sub>
 - **[faster-whisper](https://github.com/SYSTRAN/faster-whisper)** — 🆕 🐧 🪟 🍎 🔓 🆓 🐍  
   Whisper reimplemented on CTranslate2, up to 4x faster than openai/whisper at the same accuracy with less memory, plus 8-bit quantisation on CPU and GPU. The engine under WhisperX and RealtimeSTT. MIT.  
   <sub>★ 26.8k · v1.2.1 (2025-10-31)</sub>
-- **[Handy](https://github.com/cjpais/Handy)** — 🆕 🐧 🪟 🍎 🔓 🆓 🦀  
+- **[Handy](https://github.com/cjpais/Handy)** — 🐧 🪟 🍎 🔓 🆓 🦀  
   Free, open-source push-to-talk dictation into any app, working completely offline with Whisper or Parakeet models.  
   <sub>★ 38.9k · v0.10.1 (2026-11-14)</sub>
-- **[Moonshine](https://github.com/moonshine-ai/moonshine)** — 🆕 🐧 🪟 🍎 📱 🔓 🆓 🐍  
+- **[Moonshine](https://github.com/moonshine-ai/moonshine)** — 🐧 🪟 🍎 📱 🔓 🆓 🐍  
   Very low-latency streaming speech-to-text for on-device use; no account or API key. Code and default models MIT (legacy non-English models are non-commercial).  
   <sub>★ 11.5k · v0.1.6 (2026-11-06)</sub>
-- **[NVIDIA Parakeet TDT 0.6B v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3)** — 🆕 🐧 🪟 🍎 🔓 🆓 🐍  
+- **[NVIDIA Parakeet TDT 0.6B v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3)** — 🐧 🪟 🍎 🔓 🆓 🐍  
   Fast multilingual ASR model (CC-BY-4.0). Run it locally with [onnx-asr](https://github.com/istupakov/onnx-asr), [parakeet-mlx](https://github.com/senstella/parakeet-mlx) or NVIDIA NeMo.
 - **[OpenAI Whisper](https://github.com/openai/whisper)** — 🐧 🪟 🍎 🔓 🆓 🐍  
   Reference Python implementation. Accurate but slower than the C++ ports; useful when you need the exact research behaviour.  
@@ -157,7 +157,7 @@ GUI applications wrapping a local runtime in a chat interface.
 - **[sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)** — 🆕 🐧 🪟 🍎 📱 🔓 🆓 ⚙️  
   Offline speech toolkit from the Next-gen Kaldi team, on onnxruntime with no internet: streaming and file STT, TTS, VAD, diarization, keyword spotting and speech enhancement on Linux, Windows, macOS, Android, iOS and Raspberry Pi. Apache-2.0.  
   <sub>★ 16k · fa-models (2026-11-11)</sub>
-- **[VibeVoice](https://github.com/microsoft/VibeVoice)** — 🆕 🐧 🔓 🆓 🐍  
+- **[VibeVoice](https://github.com/microsoft/VibeVoice)** — 🐧 🔓 🆓 🐍  
   Microsoft's MIT-licensed voice models: VibeVoice-ASR (long-form transcription with speaker labels, 50+ languages, streaming variant) and a realtime 0.5B TTS.  
   <sub>★ 57.2k · last push 2026-10-08</sub>
 - **[Vosk](https://alphacephei.com/vosk/)** — 🐧 🪟 🍎 📱 🔓 🆓 🐍  
@@ -174,7 +174,7 @@ GUI applications wrapping a local runtime in a chat interface.
 
 ## Voice — Text-to-Speech
 
-- **[Chatterbox](https://github.com/resemble-ai/chatterbox)** — 🆕 🐧 🔓 🆓 🐍  
+- **[Chatterbox](https://github.com/resemble-ai/chatterbox)** — 🐧 🔓 🆓 🐍  
   Resemble AI's MIT-licensed voice-cloning TTS family: Multilingual (0.5B), Turbo (350M, supports tags like [laugh]) and Nano (110M, CPU).  
   <sub>★ 27.9k · v0.1.2 (2025-06-13)</sub>
 - **[Coqui TTS (idiap fork)](https://github.com/idiap/coqui-ai-TTS)** — 🐧 🪟 🍎 🔓 🆓 🐍  
@@ -182,13 +182,13 @@ GUI applications wrapping a local runtime in a chat interface.
   <sub>★ 2.4k · v0.28.0 (2026-10-19)</sub>
 - **[Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)** — 🐧 🪟 🍎 🔓 🆓 🐍  
   Tiny 82M-param TTS model (Apache-2.0), surprisingly natural for the size and fine on low-end hardware. Run it with [Kokoro-FastAPI](https://github.com/remsky/Kokoro-FastAPI) (OpenAI-compatible server) or [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx).
-- **[Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts)** — 🆕 🐧 🪟 🍎 🔓 🆓 🐍  
+- **[Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts)** — 🐧 🪟 🍎 🔓 🆓 🐍  
   Lightweight TTS from Kyutai built to run on a CPU, no GPU PyTorch needed. Code MIT, weights CC-BY-4.0.  
   <sub>★ 10.3k · v4.0.1 (2026-10-21)</sub>
 - **[Piper](https://github.com/OHF-Voice/piper1-gpl)** — 🐧 🪟 🍎 📱 🔓 🆓 ⚙️  
   Fast neural TTS, dozens of voices and languages, built for Raspberry Pi-class hardware. Development moved from rhasspy/piper (archived) to the Open Home Foundation; now GPL-3.0.  
   <sub>★ 6.3k · v1.8.0 (2026-09-04)</sub>
-- **[VoxCPM2](https://github.com/OpenBMB/VoxCPM)** — 🆕 🐧 🍎 🔓 🆓 🐍  
+- **[VoxCPM2](https://github.com/OpenBMB/VoxCPM)** — 🐧 🍎 🔓 🆓 🐍  
   Multilingual TTS with voice design and cloning from OpenBMB; Apache-2.0 code and weights. pip install voxcpm.  
   <sub>★ 42.5k · 2.0.3 (2026-05-11)</sub>
 
@@ -202,10 +202,10 @@ GUI applications wrapping a local runtime in a chat interface.
   <sub>★ 1.9k · 2.32 (2026-11-10)</sub>
 - **[InvokeAI](https://invoke.ai)** — 🐧 🪟 🍎 🔓 🆓 🐍  
   Pro-grade image-generation app with a layer-based canvas, inpainting and node workflows (FLUX, SDXL and more). Apache-2.0 and community-maintained since the founding team joined Adobe and the hosted service shut down (Oct 2025).
-- **[Mold](https://github.com/utensils/mold)** — 🆕 🐧 🍎 🪟 🔓 🆓 🦀  
+- **[Mold](https://github.com/utensils/mold)** — 🐧 🍎 🪟 🔓 🆓 🦀  
   CLI-native local image, video and 3D generation in Rust (Candle, CUDA/Metal), with an MCP server, for people, scripts and agents.  
   <sub>★ 58 · v0.37.0 (2026-10-31)</sub>
-- **[Radiant Canvas (formerly Krealize)](https://radiantbeargames.com/radiant-canvas)** — 🆕 🍎 🔒 🆓 💰  
+- **[Radiant Canvas (formerly Krealize)](https://radiantbeargames.com/radiant-canvas)** — 🍎 🔒 🆓 💰  
   Native Mac image generator and editor running open models (FLUX.2 Klein, Krea 2, Qwen Image Edit, Z-Image and more) entirely on Apple silicon via MLX. No account, no telemetry. Closed source; free tier includes every model, PRO adds formats and advanced nodes. macOS 26.2+.
 - **[SD.Next](https://github.com/vladmandic/sdnext)** — 🐧 🪟 🍎 🔓 🆓 🐍  
   All-in-one WebUI for image and video generation on Diffusers, with dozens of models, SDNQ quantisation and balanced offload for low VRAM. Runs on NVIDIA CUDA, AMD ROCm/ZLUDA, Intel Arc, OpenVINO, DirectML and Apple MPS.  
@@ -253,7 +253,7 @@ GUI applications wrapping a local runtime in a chat interface.
 - **[Open Interpreter](https://github.com/openinterpreter/openinterpreter)** — 🐧 🪟 🍎 🔓 🆓 🦀  
   Rewritten in 2026 as a Rust coding agent (a fork of OpenAI's Codex) for open models. Fully local with --oss and Ollama or LM Studio as the provider.  
   <sub>★ 68.9k · rust-v0.0.61 (2026-11-11)</sub>
-- **[Tree Ring Memory](https://github.com/TerminallyLazy/Tree-Ring-Memory)** — 🆕 🐧 🍎 🔓 🆓 🦀  
+- **[Tree Ring Memory](https://github.com/TerminallyLazy/Tree-Ring-Memory)** — 🐧 🍎 🔓 🆓 🦀  
   Local-first memory for coding agents: a Rust CLI/TUI with project-scoped SQLite/FTS recall, audit and forgetting. No account, no cloud service.  
   <sub>★ 22 · v0.15.13 (2026-09-15)</sub>
 
