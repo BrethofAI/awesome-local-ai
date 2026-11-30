@@ -1,78 +1,78 @@
 {
- "checked": "2026-11-23",
+ "checked": "2026-11-30",
  "since": true,
  "changes": [
   {
    "slug": "cline",
    "name": "Cline",
    "kind": "release",
-   "detail": "v4.1.26 → v4.1.27 (2026-11-21)"
-  },
-  {
-   "slug": "comfyui",
-   "name": "ComfyUI",
-   "kind": "release",
-   "detail": "v0.45.0 → v0.46.0 (2026-11-18)"
-  },
-  {
-   "slug": "comfyui-ltx-video",
-   "name": "ComfyUI + LTX Video",
-   "kind": "release",
-   "detail": "v0.45.0 → v0.46.0 (2026-11-18)"
-  },
-  {
-   "slug": "dictamelo",
-   "name": "Dictámelo",
-   "kind": "release",
-   "detail": "v1.0.1 → v1.0.2 (2026-11-17)"
-  },
-  {
-   "slug": "forge",
-   "name": "Forge Classic / Neo",
-   "kind": "release",
-   "detail": "2.32 → 2.33 (2026-11-21)"
+   "detail": "v4.1.27 → v4.1.28 (2026-11-26)"
   },
   {
    "slug": "goose",
    "name": "goose",
    "kind": "release",
-   "detail": "v1.59.1 → v1.60.2 (2026-11-20)"
+   "detail": "v1.60.2 → v1.61.1 (2026-11-26)"
   },
   {
-   "slug": "koboldcpp",
-   "name": "KoboldCpp",
+   "slug": "handy",
+   "name": "Handy",
    "kind": "release",
-   "detail": "v1.124.2 → v1.125.1 (2026-11-22)"
+   "detail": "v0.10.1 → v0.10.2 (2026-11-24)"
   },
   {
    "slug": "lemonade",
    "name": "Lemonade",
    "kind": "release",
-   "detail": "v2026.46.2 → v2026.47.1 (2026-11-18)"
+   "detail": "v2026.47.1 → v2026.48.3 (2026-11-25)"
+  },
+  {
+   "slug": "llama-cpp",
+   "name": "llama.cpp",
+   "kind": "release",
+   "detail": "v1.0.0 → v1.1.0 (2026-11-26)"
   },
   {
    "slug": "llama-swap",
    "name": "llama-swap",
    "kind": "release",
-   "detail": "v273 → v275 (2026-11-20)"
+   "detail": "v275 → v278 (2026-11-30)"
   },
   {
-   "slug": "nvidia-tensorrt-llm",
-   "name": "NVIDIA TensorRT-LLM",
+   "slug": "mlx",
+   "name": "MLX",
    "kind": "release",
-   "detail": "v1.2.1 → v1.3.0 (2026-11-20)"
+   "detail": "v0.32.4 → v0.32.5 (2026-11-25)"
   },
   {
-   "slug": "sherpa-onnx",
-   "name": "sherpa-onnx",
+   "slug": "open-interpreter",
+   "name": "Open Interpreter",
    "kind": "release",
-   "detail": "fa-models → v2.0.3 (2026-11-22)"
+   "detail": "rust-v0.0.61 → rust-v0.0.65 (2026-11-28)"
+  },
+  {
+   "slug": "rocm-llama-cpp-hip",
+   "name": "ROCm + llama.cpp HIP",
+   "kind": "release",
+   "detail": "v1.0.0 → v1.1.0 (2026-11-26)"
+  },
+  {
+   "slug": "vllm",
+   "name": "vLLM",
+   "kind": "title",
+   "detail": "homepage title was «vLLM», now «Just a moment...»"
   },
   {
    "slug": "wan2gp",
    "name": "WanGP",
    "kind": "release",
-   "detail": "manager-v0.1.17 → manager-v0.1.19 (2026-11-19)"
+   "detail": "manager-v0.1.19 → manager-v0.1.21 (2026-11-26)"
+  },
+  {
+   "slug": "whisper-cpp",
+   "name": "Whisper.cpp",
+   "kind": "release",
+   "detail": "v1.9.5 → v1.9.6 (2026-11-23)"
   }
  ]
 }
