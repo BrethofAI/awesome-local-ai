@@ -84,7 +84,7 @@ Engines that load LLMs, vision models, and other neural networks for inference o
 - **[KoboldCpp](https://github.com/LostRuins/koboldcpp)** — 🐧 🪟 🍎 🔓 🆓 ⚙️  
   Single-binary llama.cpp wrapper with KoboldAI UI for chat, story-writing, RP.  
   <sub>★ 12.4k · v1.125.1 (2026-11-22)</sub>
-- **[llama-swap](https://github.com/mostlygeek/llama-swap)** — 🆕 🐧 🪟 🍎 🔓 🆓 🐹  
+- **[llama-swap](https://github.com/mostlygeek/llama-swap)** — 🐧 🪟 🍎 🔓 🆓 🐹  
   One Go binary and one config file that hot-swaps models on demand in front of llama.cpp, vLLM, stable-diffusion.cpp, ComfyUI and other local servers, behind a single OpenAI/Anthropic-compatible endpoint. MIT.  
   <sub>★ 6.3k · v275 (2026-11-20)</sub>
 - **[llama.cpp](https://github.com/ggml-org/llama.cpp)** — 🐧 🪟 🍎 🔓 🆓 ⚙️  
@@ -104,7 +104,7 @@ Engines that load LLMs, vision models, and other neural networks for inference o
   Compile-once, deploy-anywhere LLM runtime. Targets WebGPU, Vulkan, CUDA, Metal, iOS, and Android from a single source.
 - **[Ollama](https://ollama.com)** — 🐧 🪟 🍎 🔓 🆓 🐹  
   Single-binary server with a built-in model library. Pull, run, and swap models with one command.
-- **[RamaLama](https://github.com/containers/ramalama)** — 🆕 🐧 🍎 🔓 🆓 🐍  
+- **[RamaLama](https://github.com/containers/ramalama)** — 🐧 🍎 🔓 🆓 🐍  
   Runs and serves models from Hugging Face, Ollama or OCI registries inside GPU-matched containers (Podman/Docker) running llama.cpp or vLLM, so the host needs no setup. Containers run with network access off. MIT.  
   <sub>★ 3.1k · v0.26.0 (2026-11-04)</sub>
 - **[SGLang](https://github.com/sgl-project/sglang)** — 🐧 🍎 🔓 🆓 🐍  
@@ -131,13 +131,13 @@ GUI applications wrapping a local runtime in a chat interface.
 
 - **[Brethof Voice Pro](https://brethof.ai/voice/)** — 🐧 🪟 🔒 💰  
   Voice-to-text, translation and subtitles, all on your own computer: transcription in 30 languages plus 22 Chinese dialects (Qwen3-ASR 0.6B / 1.7B), offline translation across 38 languages (Hunyuan MT2), text / SRT / VTT subtitles whose timings survive translation, and a voice keyboard that types into any app — the transcript or its translation. Listens to the microphone, a file, or system audio; runs on CPU or any Vulkan 1.2+ GPU (NVIDIA, AMD, Intel). Voice training from your own corrections and an MCP server for agents come with a paid licence; 14-day trial. Network use is a licence check, an update check and the model downloads you start — no audio, no text. Disclosure: maintained by us.
-- **[Buzz](https://github.com/chidiwilliams/buzz)** — 🆕 🐧 🪟 🍎 🔓 🆓 🐍  
+- **[Buzz](https://github.com/chidiwilliams/buzz)** — 🐧 🪟 🍎 🔓 🆓 🐍  
   Desktop app that transcribes and translates audio offline with Whisper (whisper.cpp with Vulkan, CUDA, Apple Silicon). Handles live microphone input, files and folders, speaker identification, and exports TXT/SRT/VTT. MIT.  
   <sub>★ 23k · v1.4.5 (2026-08-23)</sub>
 - **[Dictámelo](https://github.com/sarrazola/dictamelo)** — 🪟 🍎 🔓 🆓 💰 🦀  
   Hold-to-talk dictation into any text field, with local Whisper, Parakeet v3 and Canary models that work offline after one download, no account or API key. Cloud transcription and AI clean-up are optional extras, off the offline path.  
   <sub>★ 10 · v1.0.2 (2026-11-17)</sub>
-- **[faster-whisper](https://github.com/SYSTRAN/faster-whisper)** — 🆕 🐧 🪟 🍎 🔓 🆓 🐍  
+- **[faster-whisper](https://github.com/SYSTRAN/faster-whisper)** — 🐧 🪟 🍎 🔓 🆓 🐍  
   Whisper reimplemented on CTranslate2, up to 4x faster than openai/whisper at the same accuracy with less memory, plus 8-bit quantisation on CPU and GPU. The engine under WhisperX and RealtimeSTT. MIT.  
   <sub>★ 27k · v1.2.1 (2025-10-31)</sub>
 - **[Handy](https://github.com/cjpais/Handy)** — 🐧 🪟 🍎 🔓 🆓 🦀  
@@ -154,7 +154,7 @@ GUI applications wrapping a local runtime in a chat interface.
 - **[RealtimeSTT](https://github.com/KoljaB/RealtimeSTT)** — 🐧 🪟 🍎 🔓 🆓 🐍  
   Low-latency streaming wrapper around faster-whisper for live dictation pipelines.  
   <sub>★ 10.3k · v1.2.0 (2026-11-11)</sub>
-- **[sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)** — 🆕 🐧 🪟 🍎 📱 🔓 🆓 ⚙️  
+- **[sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)** — 🐧 🪟 🍎 📱 🔓 🆓 ⚙️  
   Offline speech toolkit from the Next-gen Kaldi team, on onnxruntime with no internet: streaming and file STT, TTS, VAD, diarization, keyword spotting and speech enhancement on Linux, Windows, macOS, Android, iOS and Raspberry Pi. Apache-2.0.  
   <sub>★ 16.1k · v2.0.3 (2026-11-22)</sub>
 - **[VibeVoice](https://github.com/microsoft/VibeVoice)** — 🐧 🔓 🆓 🐍  
@@ -227,7 +227,7 @@ GUI applications wrapping a local runtime in a chat interface.
 
 - **[Aider](https://aider.chat)** — 🐧 🪟 🍎 🔓 🆓 🐍  
   Terminal pair-programming. Bring-your-own-LLM via LiteLLM — run with Ollama or any OpenAI-compatible local endpoint.
-- **[Cline](https://github.com/cline/cline)** — 🆕 🐧 🪟 🍎 🔓 🆓 🟦  
+- **[Cline](https://github.com/cline/cline)** — 🐧 🪟 🍎 🔓 🆓 🟦  
   Open-source coding agent for VS Code, JetBrains, the terminal and a desktop app, with human-in-the-loop approval and MCP support. Runs fully locally against Ollama, LM Studio or any OpenAI-compatible server. Apache-2.0.  
   <sub>★ 71.8k · v4.1.27 (2026-11-21)</sub>
 - **[Llama.vim](https://github.com/ggml-org/llama.vim)** — 🐧 🪟 🍎 🔓 🆓  
@@ -244,10 +244,10 @@ GUI applications wrapping a local runtime in a chat interface.
 
 - **[Aider in /architect mode](https://aider.chat/docs/usage/modes.html)** — 🐧 🪟 🍎 🔓 🆓 🐍  
   Aider's planning mode separates "decide" and "edit" steps; works well with strong local reasoning models.
-- **[goose](https://github.com/aaif-goose/goose)** — 🆕 🐧 🪟 🍎 🔓 🆓 🦀  
+- **[goose](https://github.com/aaif-goose/goose)** — 🐧 🪟 🍎 🔓 🆓 🦀  
   General-purpose agent (desktop app, CLI and API) that runs on your machine, with 70+ MCP extensions. Use Ollama for a fully local setup. A Linux Foundation (Agentic AI Foundation) project, formerly block/goose. Apache-2.0.  
   <sub>★ 56.9k · v1.60.2 (2026-11-20)</sub>
-- **[Hyperconsciousness (hc)](https://github.com/louis030195/hyperconsciousness)** — 🆕 🐧 🪟 🍎 🔓 🆓 🦀  
+- **[Hyperconsciousness (hc)](https://github.com/louis030195/hyperconsciousness)** — 🐧 🪟 🍎 🔓 🆓 🦀  
   Encrypted, append-only knowledge store for local agents (Rust CLI, MIT) with scoped, expiring grants over MCP/HTTP; no hosted service required, device sync optional. Developer alpha with no independent audit yet; installer builds auto-update from GitHub by default.  
   <sub>★ 10 · last push 2026-11-16</sub>
 - **[Open Interpreter](https://github.com/openinterpreter/openinterpreter)** — 🐧 🪟 🍎 🔓 🆓 🦀  
@@ -270,7 +270,7 @@ GUI applications wrapping a local runtime in a chat interface.
   <sub>★ 12k · v0.41.0 (2026-10-29)</sub>
 - **[Qdrant](https://qdrant.tech)** — 🐧 🪟 🍎 🔓 🆓 🦀  
   High-performance vector DB. Self-host the open-source binary.
-- **[sqlite-vec](https://github.com/asg017/sqlite-vec)** — 🆕 🐧 🪟 🍎 🔓 🆓 ⚙️  
+- **[sqlite-vec](https://github.com/asg017/sqlite-vec)** — 🐧 🪟 🍎 🔓 🆓 ⚙️  
   Vector-search extension for SQLite that runs anywhere SQLite does (desktop, mobile, WASM), giving you a single-file local vector store. Pre-1.0 (alpha releases).  
   <sub>★ 8.3k · v0.1.9 (2026-03-31)</sub>
 - **[Weaviate](https://weaviate.io)** — 🐧 🪟 🍎 🔓 🆓 🐹  
@@ -332,7 +332,7 @@ The two distros that come ready for local AI out of the box. The full, ranked co
 
 ## Hardware-Specific Runtimes
 
-- **[Lemonade](https://github.com/lemonade-sdk/lemonade)** — 🆕 🐧 🪟 🍎 🔓 🆓 ⚙️  
+- **[Lemonade](https://github.com/lemonade-sdk/lemonade)** — 🐧 🪟 🍎 🔓 🆓 ⚙️  
   Local AI server tuned by AMD engineers for Ryzen AI NPUs, Radeon and Strix Halo. Serves chat, coding, speech and image models over OpenAI, Anthropic and Ollama APIs, and also runs on other PCs. Apache-2.0.  
   <sub>★ 6.3k · v2026.47.1 (2026-11-18)</sub>
 - **[MLX LM](https://github.com/ml-explore/mlx-lm)** — 🍎 🔓 🆓 🐍  
