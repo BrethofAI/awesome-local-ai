@@ -4,8 +4,7 @@ url: https://github.com/Comfy-Org/ComfyUI
 category: video-generation
 category_label: Video Generation
 tagline: ComfyUI nodes drive Lightricks LTX video models for text-to-video and image-to-video
-  generation. The chunked-loop pattern (released in our [comfyui-workflows](https://github.com/BrethofAI/comfyui-workflows))
-  produces longer outputs than vanilla LTX allows.
+  generation.
 tags:
 - Linux
 - Windows
