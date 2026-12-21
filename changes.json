@@ -1,102 +1,108 @@
 {
- "checked": "2026-12-14",
+ "checked": "2026-12-21",
  "since": true,
  "changes": [
+  {
+   "slug": "axolotl",
+   "name": "Axolotl",
+   "kind": "release",
+   "detail": "v0.21.1 → v0.22.0 (2026-12-14)"
+  },
+  {
+   "slug": "cline",
+   "name": "Cline",
+   "kind": "release",
+   "detail": "v4.1.28 → v4.1.30 (2026-12-16)"
+  },
   {
    "slug": "comfyui",
    "name": "ComfyUI",
    "kind": "release",
-   "detail": "v0.47.0 → v0.48.0 (2026-12-09)"
+   "detail": "v0.48.0 → v0.49.0 (2026-12-15)"
   },
   {
    "slug": "comfyui-ltx-video",
    "name": "ComfyUI + LTX Video",
    "kind": "release",
-   "detail": "v0.47.0 → v0.48.0 (2026-12-09)"
+   "detail": "v0.48.0 → v0.49.0 (2026-12-15)"
+  },
+  {
+   "slug": "coqui-tts",
+   "name": "Coqui TTS (idiap fork)",
+   "kind": "release",
+   "detail": "v0.28.0 → v0.29.0 (2026-12-17)"
   },
   {
    "slug": "exllamav3",
    "name": "ExLlamaV3",
    "kind": "release",
-   "detail": "v1.7.0 → v1.7.4 (2026-12-13)"
+   "detail": "v1.7.4 → v1.7.5 (2026-12-19)"
   },
   {
-   "slug": "forge",
-   "name": "Forge Classic / Neo",
+   "slug": "fastembed",
+   "name": "fastembed",
    "kind": "release",
-   "detail": "2.33.1 → 2.34 (2026-12-11)"
+   "detail": "v0.9.1 → v0.10.0 (2026-12-14)"
   },
   {
    "slug": "goose",
    "name": "goose",
    "kind": "release",
-   "detail": "v1.62.0 → v1.63.0 (2026-12-10)"
-  },
-  {
-   "slug": "handy",
-   "name": "Handy",
-   "kind": "release",
-   "detail": "v0.10.2 → v0.10.3 (2026-12-07)"
-  },
-  {
-   "slug": "koboldcpp",
-   "name": "KoboldCpp",
-   "kind": "release",
-   "detail": "v1.126.1 → v1.126.2 (2026-12-04)"
+   "detail": "v1.63.0 → v1.64.0 (2026-12-17)"
   },
   {
    "slug": "lemonade",
    "name": "Lemonade",
    "kind": "release",
-   "detail": "v2026.50.7 → v2026.50.10 (2026-12-09)"
+   "detail": "v2026.50.10 → v2026.51.5 (2026-12-16)"
+  },
+  {
+   "slug": "llama-cpp",
+   "name": "llama.cpp",
+   "kind": "release",
+   "detail": "v1.1.1 → v1.2.0 (2026-12-16)"
   },
   {
    "slug": "llama-swap",
    "name": "llama-swap",
    "kind": "release",
-   "detail": "v279 → v282 (2026-12-12)"
+   "detail": "v282 → v285 (2026-12-20)"
   },
   {
-   "slug": "open-interpreter",
-   "name": "Open Interpreter",
+   "slug": "mlx",
+   "name": "MLX",
    "kind": "release",
-   "detail": "rust-v0.0.70 → rust-v0.0.71 (2026-12-07)"
-  },
-  {
-   "slug": "openvino",
-   "name": "OpenVINO",
-   "kind": "release",
-   "detail": "2026.5.0 → 2026.5.1 (2026-12-09)"
+   "detail": "v0.32.5 → v0.33.0 (2026-12-18)"
   },
   {
    "slug": "piper",
    "name": "Piper",
    "kind": "release",
-   "detail": "v1.9.0 → v1.9.1 (2026-12-11)"
+   "detail": "v1.9.1 → v1.9.2 (2026-12-15)"
+  },
+  {
+   "slug": "rocm-llama-cpp-hip",
+   "name": "ROCm + llama.cpp HIP",
+   "kind": "release",
+   "detail": "v1.1.1 → v1.2.0 (2026-12-16)"
   },
   {
    "slug": "sherpa-onnx",
    "name": "sherpa-onnx",
    "kind": "release",
-   "detail": "v2.0.3 → js-vad (2026-12-12)"
+   "detail": "js-vad → v2.0.4 (2026-12-09)"
   },
   {
-   "slug": "tabby",
-   "name": "Tabby",
-   "kind": "archived",
-   "detail": "archived (last push 2026-06-30)"
+   "slug": "vllm",
+   "name": "vLLM",
+   "kind": "title",
+   "detail": "homepage title was «vLLM», now «Just a moment...»"
   },
   {
-   "slug": "tree-ring-memory",
-   "name": "Tree Ring Memory",
+   "slug": "wan2gp",
+   "name": "WanGP",
    "kind": "release",
-   "detail": "v0.15.13 → v0.15.18 (2026-12-14)"
-  },
-  {
-   "slug": "yap-mcp",
-   "name": "Yap MCP",
-   "kind": "release",
-   "detail": "v1.0.0 → benchmark-voice-coding-2026-2027 (2026-12-13)"
+   "detail": "manager-v0.1.22 → manager-v0.1.25 (2026-12-19)"
   }
  ]
 }
