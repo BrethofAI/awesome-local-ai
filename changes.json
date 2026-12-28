@@ -1,108 +1,66 @@
 {
- "checked": "2026-12-21",
+ "checked": "2026-12-28",
  "since": true,
  "changes": [
-  {
-   "slug": "axolotl",
-   "name": "Axolotl",
-   "kind": "release",
-   "detail": "v0.21.1 → v0.22.0 (2026-12-14)"
-  },
-  {
-   "slug": "cline",
-   "name": "Cline",
-   "kind": "release",
-   "detail": "v4.1.28 → v4.1.30 (2026-12-16)"
-  },
   {
    "slug": "comfyui",
    "name": "ComfyUI",
    "kind": "release",
-   "detail": "v0.48.0 → v0.49.0 (2026-12-15)"
+   "detail": "v0.49.0 → v0.50.0 (2026-12-23)"
   },
   {
    "slug": "comfyui-ltx-video",
    "name": "ComfyUI + LTX Video",
    "kind": "release",
-   "detail": "v0.48.0 → v0.49.0 (2026-12-15)"
-  },
-  {
-   "slug": "coqui-tts",
-   "name": "Coqui TTS (idiap fork)",
-   "kind": "release",
-   "detail": "v0.28.0 → v0.29.0 (2026-12-17)"
+   "detail": "v0.49.0 → v0.50.0 (2026-12-23)"
   },
   {
    "slug": "exllamav3",
    "name": "ExLlamaV3",
    "kind": "release",
-   "detail": "v1.7.4 → v1.7.5 (2026-12-19)"
+   "detail": "v1.7.5 → v1.7.6 (2026-12-25)"
   },
   {
-   "slug": "fastembed",
-   "name": "fastembed",
+   "slug": "koboldcpp",
+   "name": "KoboldCpp",
    "kind": "release",
-   "detail": "v0.9.1 → v0.10.0 (2026-12-14)"
-  },
-  {
-   "slug": "goose",
-   "name": "goose",
-   "kind": "release",
-   "detail": "v1.63.0 → v1.64.0 (2026-12-17)"
+   "detail": "v1.126.2 → v1.127.1 (2026-12-21)"
   },
   {
    "slug": "lemonade",
    "name": "Lemonade",
    "kind": "release",
-   "detail": "v2026.50.10 → v2026.51.5 (2026-12-16)"
-  },
-  {
-   "slug": "llama-cpp",
-   "name": "llama.cpp",
-   "kind": "release",
-   "detail": "v1.1.1 → v1.2.0 (2026-12-16)"
+   "detail": "v2026.51.5 → v2026.52.0 (2026-12-23)"
   },
   {
    "slug": "llama-swap",
    "name": "llama-swap",
    "kind": "release",
-   "detail": "v282 → v285 (2026-12-20)"
+   "detail": "v285 → v286 (2026-12-23)"
   },
   {
-   "slug": "mlx",
-   "name": "MLX",
+   "slug": "sglang",
+   "name": "SGLang",
    "kind": "release",
-   "detail": "v0.32.5 → v0.33.0 (2026-12-18)"
-  },
-  {
-   "slug": "piper",
-   "name": "Piper",
-   "kind": "release",
-   "detail": "v1.9.1 → v1.9.2 (2026-12-15)"
-  },
-  {
-   "slug": "rocm-llama-cpp-hip",
-   "name": "ROCm + llama.cpp HIP",
-   "kind": "release",
-   "detail": "v1.1.1 → v1.2.0 (2026-12-16)"
+   "detail": "v1.0.0 → v1.0.1 (2026-12-22)"
   },
   {
    "slug": "sherpa-onnx",
    "name": "sherpa-onnx",
    "kind": "release",
-   "detail": "js-vad → v2.0.4 (2026-12-09)"
-  },
-  {
-   "slug": "vllm",
-   "name": "vLLM",
-   "kind": "title",
-   "detail": "homepage title was «vLLM», now «Just a moment...»"
+   "detail": "v2.0.4 → nightly (2026-12-21)"
   },
   {
    "slug": "wan2gp",
    "name": "WanGP",
    "kind": "release",
-   "detail": "manager-v0.1.22 → manager-v0.1.25 (2026-12-19)"
+   "detail": "manager-v0.1.25 → manager-v0.1.26 (2026-12-26)"
+  },
+  {
+   "slug": "yap-mcp",
+   "name": "Yap MCP",
+   "kind": "release",
+   "detail": "benchmark-voice-coding-2026-2027 → v1.1.0 (2026-12-26)"
   }
  ]
 }
