@@ -1,0 +1,17 @@
+name: Text Embeddings Inference
+slug: text-embeddings-inference
+url: https://github.com/huggingface/text-embeddings-inference
+category: embeddings
+category_label: Embeddings
+category_order: 9
+tagline: 'Hugging Face''s server for embedding models: the one to take when many programs ask for embeddings and the answer has to be quick. Apache-2.0.'
+tags:
+- Linux
+- macOS
+- open source
+- free
+- Rust
+added: '2026-12-31'
+verified: '2026-12-31'
+list: local-ai
+rank: 3

@@ -1,12 +1,9 @@
 name: LM Studio
 slug: lm-studio
 url: https://lmstudio.ai/download
-category: inference-runtimes
-category_label: Inference Runtimes
-tagline: Polished desktop app for discovering, downloading and running local LLMs
-  (llama.cpp and MLX engines), with an OpenAI-compatible server, the lms CLI and the
-  headless llmster daemon. Free for personal and commercial use. Its sibling app Bionic
-  is an agent with optional paid cloud models (account needed only for those).
+category: desktop-chat-apps
+category_label: Desktop Chat Apps
+tagline: Polished desktop app for discovering, downloading and running local LLMs (llama.cpp and MLX engines), with an OpenAI-compatible server, the lms CLI and the headless llmster daemon. Free for personal and commercial use. Its sibling app Bionic is an agent with optional paid cloud models (account needed only for those).
 tags:
 - Linux
 - Windows
@@ -16,5 +13,6 @@ tags:
 - C/C++
 list: local-ai
 added: '2026-04-30'
-category_order: 0
+category_order: 1
 verified: '2026-10-05'
+rank: 1

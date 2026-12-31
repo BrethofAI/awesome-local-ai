@@ -3,8 +3,7 @@ slug: openvino
 url: https://github.com/openvinotoolkit/openvino
 category: hardware-specific-runtimes
 category_label: Hardware-Specific Runtimes
-tagline: Intel's inference toolkit. CPU, iGPU, dGPU (Arc), and NPU support for Intel
-  laptops.
+tagline: Intel's inference toolkit. CPU, iGPU, dGPU (Arc), and NPU support for Intel laptops.
 tags:
 - Linux
 - Windows
@@ -16,3 +15,4 @@ list: local-ai
 added: '2026-04-30'
 category_order: 13
 verified: '2026-10-05'
+rank: 3

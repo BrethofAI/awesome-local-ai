@@ -37,8 +37,7 @@ To be listed:
 And it has to be one of the best of its kind. We would rather leave a good
 tool out than fill the list; everything else has a place in
 [The Global Almanac](https://theglobalalmanac.com/). 🆕 marks a listing from
-the last 60 days, and our weekly check looks for links that died and
-projects that stopped.
+the last 60 days. In each category the best one stands first.
 
 <!-- github-only -->
 ## Legend
@@ -53,19 +52,18 @@ projects that stopped.
 <!-- LIST:START -->
 ## Contents
 
-- [Inference Runtimes](#inference-runtimes) (11)
+- [Inference Runtimes](#inference-runtimes) (4)
 - [Desktop Chat Apps](#desktop-chat-apps) (3)
 - [Voice — Speech-to-Text](#voice-—-speech-to-text) (11)
 - [Voice — Text-to-Speech](#voice-—-text-to-speech) (4)
-- [Image Generation](#image-generation) (4)
-- [Video Generation](#video-generation) (1)
+- [Image & Video Generation](#image--video-generation) (5)
 - [Code Assistants](#code-assistants) (3)
-- [Local Agents](#local-agents) (2)
-- [Vector Databases](#vector-databases) (6)
+- [Local Agents](#local-agents) (1)
+- [Vector Databases](#vector-databases) (4)
 - [Embeddings](#embeddings) (3)
-- [Training & Fine-tuning](#training--fine-tuning) (4)
+- [Training & Fine-tuning](#training--fine-tuning) (5)
 - [Local Search & RAG](#local-search--rag) (6)
-- [Hardware-Specific Runtimes](#hardware-specific-runtimes) (4)
+- [Hardware-Specific Runtimes](#hardware-specific-runtimes) (3)
 
 <!-- The list below is generated from entries/*.yaml by scripts/gen_awesome_readme.py. Edit the YAML, not this section. -->
 
@@ -73,45 +71,28 @@ projects that stopped.
 
 Engines that load LLMs, vision models, and other neural networks for inference on your hardware.
 
-- **[ExLlamaV3](https://github.com/turboderp-org/exllamav3)** — 🐧 🪟 🔓 🆓 🐍  
-  Fast quantised-LLM inference on consumer NVIDIA GPUs, with preliminary ROCm support for recent AMD GPUs (RDNA 3 and newer); successor to ExLlamaV2 (archived by its author). Serve it with [TabbyAPI](https://github.com/theroyallab/tabbyAPI).  
-  <sub>★ 2.1k · v1.7.6 (2026-12-25)</sub>
-- **[Jan](https://jan.ai)** — 🐧 🪟 🍎 🔓 🆓 🟦  
-  Open-source ChatGPT alternative. Bundles llama.cpp + a clean UI.
-- **[KoboldCpp](https://github.com/LostRuins/koboldcpp)** — 🐧 🪟 🍎 🔓 🆓 ⚙️  
-  Single-binary llama.cpp wrapper with KoboldAI UI for chat, story-writing, RP.  
-  <sub>★ 12.6k · v1.127.1 (2026-12-21)</sub>
-- **[llama-swap](https://github.com/mostlygeek/llama-swap)** — 🐧 🪟 🍎 🔓 🆓 🐹  
-  One Go binary and one config file that hot-swaps models on demand in front of llama.cpp, vLLM, stable-diffusion.cpp, ComfyUI and other local servers, behind a single OpenAI/Anthropic-compatible endpoint. MIT.  
-  <sub>★ 6.6k · v286 (2026-12-23)</sub>
 - **[llama.cpp](https://github.com/ggml-org/llama.cpp)** — 🐧 🪟 🍎 🔓 🆓 ⚙️  
   Reference C++ implementation for running LLaMA-family and other transformer models with GGUF quantization. Powers most of the others in this section.  
   <sub>★ 141k · v1.2.0 (2026-12-16)</sub>
-- **[llamafile](https://github.com/mozilla-ai/llamafile)** — 🐧 🪟 🍎 🔓 🆓 ⚙️  
-  Mozilla's one-file LLM: model and llama.cpp runtime in a single executable that runs on Linux, Windows and macOS without an install.  
-  <sub>★ 27k · 0.10.7 (2026-12-04)</sub>
-- **[LM Studio](https://lmstudio.ai/download)** — 🐧 🪟 🍎 🔒 🆓 ⚙️  
-  Polished desktop app for discovering, downloading and running local LLMs (llama.cpp and MLX engines), with an OpenAI-compatible server, the lms CLI and the headless llmster daemon. Free for personal and commercial use. Its sibling app Bionic is an agent with optional paid cloud models (account needed only for those).
-- **[LocalAI](https://localai.io)** — 🐧 🪟 🍎 🔓 🆓 🐹  
-  Self-hosted, OpenAI-compatible inference server. Text, image, audio, embeddings — all on your machine.
-- **[Ollama](https://ollama.com)** — 🐧 🪟 🍎 🔓 🆓 🐹  
-  Single-binary server with a built-in model library. Pull, run, and swap models with one command.
+- **[vLLM](https://docs.vllm.ai)** — 🐧 🔓 🆓 🐍  
+  High-throughput inference engine with PagedAttention. Designed for serving, not desktop chat — pair with Open WebUI or LiteLLM.
 - **[SGLang](https://github.com/sgl-project/sglang)** — 🐧 🍎 🔓 🆓 🐍  
   Fast serving framework for LLMs, VLMs and diffusion models (built-in SGLang Diffusion), with RadixAttention prefix caching and structured output. NVIDIA, AMD, Intel, TPU and Apple Silicon.  
   <sub>★ 40.2k · v1.0.1 (2026-12-22)</sub>
-- **[vLLM](https://docs.vllm.ai)** — 🐧 🔓 🆓 🐍  
-  High-throughput inference engine with PagedAttention. Designed for serving, not desktop chat — pair with Open WebUI or LiteLLM.
+- **[ExLlamaV3](https://github.com/turboderp-org/exllamav3)** — 🐧 🪟 🔓 🆓 🐍  
+  Fast quantised-LLM inference on consumer NVIDIA GPUs, with preliminary ROCm support for recent AMD GPUs (RDNA 3 and newer); successor to ExLlamaV2 (archived by its author). Serve it with [TabbyAPI](https://github.com/theroyallab/tabbyAPI).  
+  <sub>★ 2.1k · v1.7.6 (2026-12-25)</sub>
 
 ## Desktop Chat Apps
 
 GUI applications wrapping a local runtime in a chat interface.
 
+- **[LM Studio](https://lmstudio.ai/download)** — 🐧 🪟 🍎 🔒 🆓 ⚙️  
+  Polished desktop app for discovering, downloading and running local LLMs (llama.cpp and MLX engines), with an OpenAI-compatible server, the lms CLI and the headless llmster daemon. Free for personal and commercial use. Its sibling app Bionic is an agent with optional paid cloud models (account needed only for those).
+- **[Jan](https://jan.ai)** — 🐧 🪟 🍎 🔓 🆓 🟦  
+  Open-source ChatGPT alternative. Bundles llama.cpp + a clean UI.
 - **[Anything LLM](https://anythingllm.com)** — 🐧 🪟 🍎 🔓 🆓 🟦  
   Workspace-style chat with built-in RAG. Works fully offline with a local LLM provider.
-- **[LibreChat](https://github.com/LibreChat-AI/LibreChat)** — 🆕 🐧 🪟 🍎 🌐 🔓 🆓 🟦  
-  Self-hosted chat platform for several people, with agents, MCP and shared projects. Connects local models next to cloud ones, so pick a local endpoint to stay offline.
-- **[Open WebUI](https://openwebui.com)** — 🐧 🪟 🍎 🌐 🔓 🆓 🐍  
-  Self-hosted ChatGPT-style web UI. Pair with Ollama or any OpenAI-compatible local server. Source-available under the Open WebUI License (BSD-style plus a branding clause).
 
 ## Voice — Speech-to-Text
 
@@ -149,36 +130,33 @@ GUI applications wrapping a local runtime in a chat interface.
 
 ## Voice — Text-to-Speech
 
+- **[Fish Audio Drama 3](https://huggingface.co/fishaudio/drama-3)** — 🆕 🐧 source-available  
+  The best open model for audiobooks and scenes with several speakers, up to 16 in one text: first among open models in Artificial Analysis' blind voice arena. It needs a large graphics card, and Fish Audio's own licence has terms for commercial use, so read it first.
+- **[VoxCPM2](https://github.com/OpenBMB/VoxCPM)** — 🐧 🍎 🔓 🆓 🐍  
+  Multilingual TTS with voice design and cloning from OpenBMB; Apache-2.0 code and weights. pip install voxcpm.  
+  <sub>★ 44.8k · 2.0.3 (2026-05-11)</sub>
 - **[Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)** — 🐧 🪟 🍎 🔓 🆓 🐍  
   Tiny 82M-param TTS model (Apache-2.0), surprisingly natural for the size and fine on low-end hardware. Run it with [Kokoro-FastAPI](https://github.com/remsky/Kokoro-FastAPI) (OpenAI-compatible server) or [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx).
 - **[Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts)** — 🐧 🪟 🍎 🔓 🆓 🐍  
   Lightweight TTS from Kyutai built to run on a CPU, no GPU PyTorch needed. Code MIT, weights CC-BY-4.0.  
   <sub>★ 10.8k · v4.0.1 (2026-10-21)</sub>
-- **[Piper](https://github.com/OHF-Voice/piper1-gpl)** — 🐧 🪟 🍎 📱 🔓 🆓 ⚙️  
-  Fast neural TTS, dozens of voices and languages, built for Raspberry Pi-class hardware. Development moved from rhasspy/piper (archived) to the Open Home Foundation; now GPL-3.0.  
-  <sub>★ 6.8k · v1.9.2 (2026-12-15)</sub>
-- **[VoxCPM2](https://github.com/OpenBMB/VoxCPM)** — 🐧 🍎 🔓 🆓 🐍  
-  Multilingual TTS with voice design and cloning from OpenBMB; Apache-2.0 code and weights. pip install voxcpm.  
-  <sub>★ 44.8k · 2.0.3 (2026-05-11)</sub>
 
-## Image Generation
+## Image & Video Generation
 
 - **[ComfyUI](https://github.com/Comfy-Org/ComfyUI)** — 🐧 🪟 🍎 🔓 🆓 🐍  
-  Node-graph workflow editor for diffusion models. Powers most modern local image and video pipelines.  
+  The engine everybody else builds on: newest open models first, any pipeline you can draw, for images and for video. In an RTX 4090 test it was the fastest of four programs for video. Its node graph takes time to learn.  
   <sub>★ 153.4k · v0.50.0 (2026-12-23)</sub>
-- **[Forge Classic / Neo](https://github.com/Haoming02/sd-webui-forge-classic)** — 🐧 🪟 🍎 🔓 🆓 🐍  
-  The maintained continuation of lllyasviel's Forge (the original has not moved since mid-2025). Low-VRAM A1111-style UI; the default Neo branch adds newer model support. AGPL-3.0.  
-  <sub>★ 2k · 2.34 (2026-12-11)</sub>
-- **[InvokeAI](https://invoke.ai)** — 🐧 🪟 🍎 🔓 🆓 🐍  
-  Pro-grade image-generation app with a layer-based canvas, inpainting and node workflows (FLUX, SDXL and more). Apache-2.0 and community-maintained since the founding team joined Adobe and the hosted service shut down (Oct 2025).
-- **[Stability Matrix](https://github.com/LykosAI/StabilityMatrix)** — 🆕 🐧 🪟 🍎 🔓 🆓  
-  Installs and updates ComfyUI and other image UIs, and lets them share one models folder.
-
-## Video Generation
-
 - **[WanGP](https://github.com/deepbeepmeep/WanGP)** — 🐧 🪟 🍎 source-available 🆓 🐍  
-  Low-VRAM video, image and audio generator for consumer GPUs ("for the GPU Poor"), covering Wan 2.1/2.2, LTX-2, Hunyuan Video, Qwen Image, Z-Image, Flux and Qwen3 TTS in one web UI. Formerly Wan2GP.  
+  The best for video on a small graphics card, about 6 to 16 GB: it streams the model from normal memory. Covers Wan, LTX, Hunyuan Video and MiniMax H3 in one web page. Updates every few days and has no stable version.  
   <sub>★ 13.7k · manager-v0.1.26 (2026-12-26)</sub>
+- **[SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)** — 🆕 🐧 🪟 🍎 🔓 🆓  
+  ComfyUI without the nodes: type a prompt, set the settings, get the same picture at the same speed. The best for comparison grids and several graphics cards. MIT.  
+  <sub>★ 4.9k · 0.9.8-Beta (2026-02-06)</sub>
+- **[Forge Neo](https://github.com/Haoming02/sd-webui-forge-classic/tree/neo)** — 🐧 🪟 🍎 🔓 🆓 🐍  
+  The best classic one-screen interface, if you grew up with AUTOMATIC1111: it still runs the current models. Slower than ComfyUI when a model does not fit your graphics memory. AGPL-3.0.  
+  <sub>★ 2k · 2.34 (2026-12-11)</sub>
+- **[Krita AI Diffusion](https://github.com/Acly/krita-ai-diffusion)** — 🆕 🐧 🪟 🍎 🔓 🆓 🐍  
+  The best for painting: generative fill, inpainting and live painting inside Krita, a real image editor. It sets up its own local ComfyUI. GPL-3.0.
 
 ## Code Assistants
 
@@ -195,53 +173,43 @@ GUI applications wrapping a local runtime in a chat interface.
 - **[goose](https://github.com/aaif-goose/goose)** — 🐧 🪟 🍎 🔓 🆓 🦀  
   General-purpose agent (desktop app, CLI and API) that runs on your machine, with 70+ MCP extensions. Use Ollama for a fully local setup. A Linux Foundation (Agentic AI Foundation) project, formerly block/goose. Apache-2.0.  
   <sub>★ 58.3k · v1.64.0 (2026-12-17)</sub>
-- **[Open Interpreter](https://github.com/openinterpreter/openinterpreter)** — 🐧 🪟 🍎 🔓 🆓 🦀  
-  Rewritten in 2026 as a Rust coding agent (a fork of OpenAI's Codex) for open models. Fully local with --oss and Ollama or LM Studio as the provider.  
-  <sub>★ 69.1k · rust-v0.0.71 (2026-12-07)</sub>
 
 ## Vector Databases
 
-- **[Chroma](https://github.com/chroma-core/chroma)** — 🐧 🪟 🍎 🔓 🆓 🐍  
-  Open-source (Apache-2.0) embedding database. Use it in-process with on-disk persistence (pip install chromadb) or as a local server (chroma run); Chroma Cloud is optional.  
-  <sub>★ 30k · 1.5.9 (2026-05-05)</sub>
-- **[Faiss](https://github.com/facebookresearch/faiss)** — 🐧 🪟 🍎 🔓 🆓 ⚙️  
-  Library for similarity search. The retrieval engine inside many of the others.  
-  <sub>★ 42.2k · v1.16.1 (2026-12-04)</sub>
+- **[Qdrant](https://qdrant.tech)** — 🐧 🪟 🍎 🔓 🆓 🦀  
+  High-performance vector DB. Self-host the open-source binary.
 - **[LanceDB](https://github.com/lancedb/lancedb)** — 🐧 🪟 🍎 🔓 🆓 🦀  
   Embedded vector database on the Lance columnar format. Runs in-process (Python, TypeScript, Rust) on local disk or object storage, with no server.  
   <sub>★ 12.2k · v0.42.1 (2026-11-30)</sub>
+- **[Faiss](https://github.com/facebookresearch/faiss)** — 🐧 🪟 🍎 🔓 🆓 ⚙️  
+  Library for similarity search. The retrieval engine inside many of the others.  
+  <sub>★ 42.2k · v1.16.1 (2026-12-04)</sub>
 - **[pgvector](https://github.com/pgvector/pgvector)** — 🆕 🐧 🪟 🍎 🔓 🆓 ⚙️  
   Vector search inside PostgreSQL: exact and approximate nearest-neighbour search next to the rest of your data.
-- **[Qdrant](https://qdrant.tech)** — 🐧 🪟 🍎 🔓 🆓 🦀  
-  High-performance vector DB. Self-host the open-source binary.
-- **[sqlite-vec](https://github.com/asg017/sqlite-vec)** — 🐧 🪟 🍎 🔓 🆓 ⚙️  
-  Vector-search extension for SQLite that runs anywhere SQLite does (desktop, mobile, WASM), giving you a single-file local vector store. Pre-1.0 (alpha releases).  
-  <sub>★ 8.3k · v0.1.9 (2026-03-31)</sub>
 
 ## Embeddings
 
-- **[BGE](https://github.com/FlagOpen/FlagEmbedding)** — 🐧 🪟 🍎 🔓 🆓 🐍  
-  BAAI's BGE family. Strong English + multilingual variants. Run via llama.cpp, sentence-transformers, or fastembed.  
-  <sub>★ 12.4k · v1.4.2 (2026-08-24)</sub>
-- **[fastembed](https://github.com/qdrant/fastembed)** — 🐧 🪟 🍎 🔓 🆓 🐍  
-  Lightweight CPU-friendly embedding library by Qdrant.  
-  <sub>★ 3.4k · v0.10.0 (2026-12-14)</sub>
 - **[Sentence Transformers](https://www.sbert.net)** — 🐧 🪟 🍎 🔓 🆓 🐍  
   Reference Python library for sentence + paragraph embeddings.
+- **[Qwen3-Embedding](https://huggingface.co/Qwen/Qwen3-Embedding-8B)** — 🆕 🐧 🪟 🍎 🔓 🆓  
+  The best search quality you can run yourself under a free licence (Apache-2.0): the 8B model stands 4th on the multilingual MTEB board, behind larger or restricted ones. The 0.6B runs on almost anything.
+- **[Text Embeddings Inference](https://github.com/huggingface/text-embeddings-inference)** — 🆕 🐧 🍎 🔓 🆓 🦀  
+  Hugging Face's server for embedding models: the one to take when many programs ask for embeddings and the answer has to be quick. Apache-2.0.
 
 ## Training & Fine-tuning
 
-- **[AI Toolkit (Ostris)](https://github.com/ostris/ai-toolkit)** — 🐧 🪟 🍎 🔓 🆓 🐍  
-  Training toolkit with a web UI for LoRAs and fine-tunes of diffusion models (FLUX.1/2, Qwen-Image, Z-Image, SDXL, Wan 2.x, LTX-2 and more). Works on consumer GPUs; Apple Silicon is experimental.  
-  <sub>★ 13k · last push 2026-12-26</sub>
+- **[Unsloth](https://unsloth.ai)** — 🐧 🪟 🍎 🔓 🆓 🐍  
+  Open-source desktop app and Python library to run and fine-tune models locally (LLMs, vision, TTS, diffusion, embeddings). Training is about 2x faster with up to 70% less VRAM; NVIDIA, AMD and Intel GPUs or CPU.
 - **[Axolotl](https://github.com/axolotl-ai-cloud/axolotl)** — 🐧 🔓 🆓 🐍  
   Config-driven fine-tuning framework. LoRA, QLoRA, full fine-tunes.  
   <sub>★ 12.8k · v0.22.0 (2026-12-14)</sub>
-- **[MLX](https://github.com/ml-explore/mlx)** — 🍎 🐧 🔓 🆓 🐍  
-  Apple's array/ML framework, native on Apple Silicon (unified memory, Metal), with CUDA and CPU backends on Linux. Train and infer without CUDA workarounds on M-series Macs.  
-  <sub>★ 29.6k · v0.33.0 (2026-12-18)</sub>
-- **[Unsloth](https://unsloth.ai)** — 🐧 🪟 🍎 🔓 🆓 🐍  
-  Open-source desktop app and Python library to run and fine-tune models locally (LLMs, vision, TTS, diffusion, embeddings). Training is about 2x faster with up to 70% less VRAM; NVIDIA, AMD and Intel GPUs or CPU.
+- **[LLaMA-Factory](https://github.com/hiyouga/LlamaFactory)** — 🆕 🐧 🪟 🔓 🆓 🐍  
+  The best start into fine-tuning: a web page instead of code, more than 100 models, and nearly the speed of Unsloth when it uses Unsloth inside. Apache-2.0.
+- **[AI Toolkit (Ostris)](https://github.com/ostris/ai-toolkit)** — 🐧 🪟 🍎 🔓 🆓 🐍  
+  Training toolkit with a web UI for LoRAs and fine-tunes of diffusion models (FLUX.1/2, Qwen-Image, Z-Image, SDXL, Wan 2.x, LTX-2 and more). Works on consumer GPUs; Apple Silicon is experimental.  
+  <sub>★ 13k · last push 2026-12-26</sub>
+- **[OneTrainer](https://github.com/Nerogar/OneTrainer)** — 🆕 🐧 🪟 🔓 🆓 🐍  
+  Trains image models with less memory and more speed than AI Toolkit once it is set up right, and there is more to set up. AGPL-3.0.
 
 ## Local Search & RAG
 
@@ -264,9 +232,6 @@ GUI applications wrapping a local runtime in a chat interface.
 
 ## Hardware-Specific Runtimes
 
-- **[Lemonade](https://github.com/lemonade-sdk/lemonade)** — 🐧 🪟 🍎 🔓 🆓 ⚙️  
-  Local AI server tuned by AMD engineers for Ryzen AI NPUs, Radeon and Strix Halo. Serves chat, coding, speech and image models over OpenAI, Anthropic and Ollama APIs, and also runs on other PCs. Apache-2.0.  
-  <sub>★ 6.5k · v2026.52.0 (2026-12-23)</sub>
 - **[MLX LM](https://github.com/ml-explore/mlx-lm)** — 🍎 🔓 🆓 🐍  
   Apple's LLM runtime on MLX for Apple Silicon. Generate, quantise, serve and LoRA/full-fine-tune Hugging Face models (pip install mlx-lm); the engine behind LM Studio's MLX backend.  
   <sub>★ 8.1k · v0.32.2 (2026-10-16)</sub>

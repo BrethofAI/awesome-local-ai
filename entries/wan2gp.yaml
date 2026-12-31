@@ -1,11 +1,9 @@
 name: WanGP
 slug: wan2gp
 url: https://github.com/deepbeepmeep/WanGP
-category: video-generation
-category_label: Video Generation
-tagline: Low-VRAM video, image and audio generator for consumer GPUs ("for the GPU
-  Poor"), covering Wan 2.1/2.2, LTX-2, Hunyuan Video, Qwen Image, Z-Image, Flux and
-  Qwen3 TTS in one web UI. Formerly Wan2GP.
+category: image-generation
+category_label: Image & Video Generation
+tagline: 'The best for video on a small graphics card, about 6 to 16 GB: it streams the model from normal memory. Covers Wan, LTX, Hunyuan Video and MiniMax H3 in one web page. Updates every few days and has no stable version.'
 tags:
 - Linux
 - Windows
@@ -15,5 +13,6 @@ tags:
 - Python
 list: local-ai
 added: '2026-04-30'
-category_order: 5
+category_order: 4
 verified: '2026-11-12'
+rank: 2

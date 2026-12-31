@@ -1,0 +1,18 @@
+name: Krita AI Diffusion
+slug: krita-ai-diffusion
+url: https://github.com/Acly/krita-ai-diffusion
+category: image-generation
+category_label: Image & Video Generation
+category_order: 4
+tagline: 'The best for painting: generative fill, inpainting and live painting inside Krita, a real image editor. It sets up its own local ComfyUI. GPL-3.0.'
+tags:
+- Linux
+- Windows
+- macOS
+- open source
+- free
+- Python
+added: '2026-12-31'
+verified: '2026-12-31'
+list: local-ai
+rank: 5

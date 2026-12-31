@@ -1,11 +1,9 @@
-name: Forge Classic / Neo
+name: Forge Neo
 slug: forge
-url: https://github.com/Haoming02/sd-webui-forge-classic
+url: https://github.com/Haoming02/sd-webui-forge-classic/tree/neo
 category: image-generation
-category_label: Image Generation
-tagline: The maintained continuation of lllyasviel's Forge (the original has not moved
-  since mid-2025). Low-VRAM A1111-style UI; the default Neo branch adds newer model
-  support. AGPL-3.0.
+category_label: Image & Video Generation
+tagline: 'The best classic one-screen interface, if you grew up with AUTOMATIC1111: it still runs the current models. Slower than ComfyUI when a model does not fit your graphics memory. AGPL-3.0.'
 tags:
 - Linux
 - Windows
@@ -17,3 +15,4 @@ list: local-ai
 added: '2026-04-30'
 category_order: 4
 verified: '2026-10-13'
+rank: 4

@@ -10,19 +10,16 @@ The project is a maintained index of software for inference, voice, image genera
 - [Why this list exists](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#why-this-list-exists): Explanation of the strict rule requiring inference on user hardware without transmitting data off-device during normal use.
 - [Inclusion rules](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#inclusion-rules): Criteria for listing tools, including local hardware inference, no mandatory accounts, verifiable provenance, and honest labeling.
 - [Legend](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#legend): Explanation of icons indicating operating systems, source availability, pricing, programming languages, and recent listing status.
-- [Inference Runtimes](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#inference-runtimes): Engines for running LLMs and vision models locally, including llama.cpp, ExLlamaV3, and LM Studio.
-- [Desktop Chat Apps](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#desktop-chat-apps): GUI applications wrapping local runtimes in chat interfaces, including Anything LLM, Msty Studio, and Open WebUI.
-- [Voice — Speech-to-Text](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#voice--speech-to-text): Offline speech-to-text tools like Buzz and faster-whisper for transcription and translation.
-- [Voice — Text-to-Speech](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#voice--text-to-speech): Local text-to-speech engines for voice cloning, multilingual synthesis, and low-resource hardware.
-- [Image Generation](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#image-generation): Local image generation interfaces, including node editors, WebUIs, and CLI tools.
-- [Video Generation](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#video-generation): Local video generation tools for text-to-video and image-to-video on consumer GPUs.
-- [Code Assistants](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#code-assistants): Local code assistants and IDE plugins for completions and chat, such as Aider and Cline.
-- [Local Agents](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#local-agents): Local AI agents and memory systems, including goose, Open Interpreter, and Tree Ring Memory.
-- [Vector Databases](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#vector-databases): Local vector databases and similarity search libraries, including Chroma, Faiss, and LanceDB.
-- [Embeddings](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#embeddings): Embedding libraries and models including BGE, fastembed, and Sentence Transformers for generating local text vectors.
-- [Training & Fine-tuning](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#training--fine-tuning): Tools for training and fine-tuning models, including AI Toolkit, Axolotl, diffusion-pipe, MLX, and Unsloth.
-- [Local Search & RAG](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#local-search--rag): Local search and RAG tools like Anything LLM, LlamaIndex, PrivateGPT, SearXNG, and Vane for offline retrieval.
-- [Operating Systems Tuned for AI](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#operating-systems-tuned-for-ai): Linux distributions tuned for local AI, specifically CachyOS and Pop!_OS, with optimized GPU drivers and kernels.
-- [Hardware-Specific Runtimes](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#hardware-specific-runtimes): Hardware-specific runtimes including Lemonade, MLX LM, TensorRT-LLM, OpenVINO, and ROCm for various AI hardware.
-- [Translation](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#translation): Earshot AI, an iOS app for on-device translation of speech, text, and photos with a bundled model.
+- [Inference Runtimes](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#inference-runtimes): llama.cpp, vLLM, SGLang, ExLlamaV3.
+- [Desktop Chat Apps](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#desktop-chat-apps): LM Studio, Jan, Anything LLM.
+- [Voice — Speech-to-Text](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#voice-—-speech-to-text): Brethof Voice Pro, Buzz, faster-whisper, Handy, Moonshine, NVIDIA Parakeet TDT 0.6B v3, OpenAI Whisper, sherpa-onnx, VibeVoice, Whisper.cpp, WhisperX.
+- [Voice — Text-to-Speech](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#voice-—-text-to-speech): Fish Audio Drama 3, VoxCPM2, Kokoro, Kyutai Pocket TTS.
+- [Image & Video Generation](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#image--video-generation): ComfyUI, WanGP, SwarmUI, Forge Neo, Krita AI Diffusion.
+- [Code Assistants](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#code-assistants): Kilo Code, Llama.vim, OpenCode.
+- [Local Agents](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#local-agents): goose.
+- [Vector Databases](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#vector-databases): Qdrant, LanceDB, Faiss, pgvector.
+- [Embeddings](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#embeddings): Sentence Transformers, Qwen3-Embedding, Text Embeddings Inference.
+- [Training & Fine-tuning](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#training--fine-tuning): Unsloth, Axolotl, LLaMA-Factory, AI Toolkit (Ostris), OneTrainer.
+- [Local Search & RAG](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#local-search--rag): Docling, LlamaIndex, Open Notebook, PrivateGPT, SearXNG, Vane (formerly Perplexica).
+- [Hardware-Specific Runtimes](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#hardware-specific-runtimes): MLX LM, NVIDIA TensorRT-LLM, OpenVINO.
 - [Related work](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#related-work): Curated lists of related projects, including llms.txt tools, privacy AI, MCP servers, and Linux distributions.

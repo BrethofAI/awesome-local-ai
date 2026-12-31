@@ -1,0 +1,17 @@
+name: Qwen3-Embedding
+slug: qwen3-embedding
+url: https://huggingface.co/Qwen/Qwen3-Embedding-8B
+category: embeddings
+category_label: Embeddings
+category_order: 9
+tagline: 'The best search quality you can run yourself under a free licence (Apache-2.0): the 8B model stands 4th on the multilingual MTEB board, behind larger or restricted ones. The 0.6B runs on almost anything.'
+tags:
+- Linux
+- Windows
+- macOS
+- open source
+- free
+added: '2026-12-31'
+verified: '2026-12-31'
+list: local-ai
+rank: 2

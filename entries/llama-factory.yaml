@@ -1,0 +1,17 @@
+name: LLaMA-Factory
+slug: llama-factory
+url: https://github.com/hiyouga/LlamaFactory
+category: training-fine-tuning
+category_label: Training & Fine-tuning
+category_order: 10
+tagline: 'The best start into fine-tuning: a web page instead of code, more than 100 models, and nearly the speed of Unsloth when it uses Unsloth inside. Apache-2.0.'
+tags:
+- Linux
+- Windows
+- open source
+- free
+- Python
+added: '2026-12-31'
+verified: '2026-12-31'
+list: local-ai
+rank: 3

@@ -1,0 +1,17 @@
+name: SwarmUI
+slug: swarmui
+url: https://github.com/mcmonkeyprojects/SwarmUI
+category: image-generation
+category_label: Image & Video Generation
+category_order: 4
+tagline: 'ComfyUI without the nodes: type a prompt, set the settings, get the same picture at the same speed. The best for comparison grids and several graphics cards. MIT.'
+tags:
+- Linux
+- Windows
+- macOS
+- open source
+- free
+added: '2026-12-31'
+verified: '2026-12-31'
+list: local-ai
+rank: 3

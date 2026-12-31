@@ -37,8 +37,7 @@ To be listed:
 And it has to be one of the best of its kind. We would rather leave a good
 tool out than fill the list; everything else has a place in
 [The Global Almanac](https://theglobalalmanac.com/). 🆕 marks a listing from
-the last 60 days, and our weekly check looks for links that died and
-projects that stopped.
+the last 60 days. In each category the best one stands first.
 
 <!-- github-only -->
 ## Legend

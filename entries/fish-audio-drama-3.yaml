@@ -1,0 +1,14 @@
+name: Fish Audio Drama 3
+slug: fish-audio-drama-3
+url: https://huggingface.co/fishaudio/drama-3
+category: voice-text-to-speech
+category_label: Voice — Text-to-Speech
+category_order: 3
+tagline: 'The best open model for audiobooks and scenes with several speakers, up to 16 in one text: first among open models in Artificial Analysis'' blind voice arena. It needs a large graphics card, and Fish Audio''s own licence has terms for commercial use, so read it first.'
+tags:
+- Linux
+- source-available
+added: '2026-12-31'
+verified: '2026-12-31'
+list: local-ai
+rank: 1

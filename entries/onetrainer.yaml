@@ -1,0 +1,17 @@
+name: OneTrainer
+slug: onetrainer
+url: https://github.com/Nerogar/OneTrainer
+category: training-fine-tuning
+category_label: Training & Fine-tuning
+category_order: 10
+tagline: Trains image models with less memory and more speed than AI Toolkit once it is set up right, and there is more to set up. AGPL-3.0.
+tags:
+- Linux
+- Windows
+- open source
+- free
+- Python
+added: '2026-12-31'
+verified: '2026-12-31'
+list: local-ai
+rank: 5
