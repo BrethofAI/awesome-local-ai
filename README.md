@@ -34,12 +34,11 @@ To be listed:
 - Source code or signed binaries — verifiable provenance.
 - A real artefact you can install today, not a "coming soon" page.
 
-New or small is fine: we don't turn a tool away for being young or
-little-known. Every entry is labelled honestly instead — 🆕 marks a
-listing from the last 60 days — and our weekly check removes anything that
-stops working or goes six months without a release, commit or merged PR.
-We decline only tools with nothing real to point at, misleading claims,
-or no local mode at all.
+And it has to be one of the best of its kind. We would rather leave a good
+tool out than fill the list; everything else has a place in
+[The Global Almanac](https://theglobalalmanac.com/). 🆕 marks a listing from
+the last 60 days, and our weekly check looks for links that died and
+projects that stopped.
 
 <!-- github-only -->
 ## Legend
@@ -54,21 +53,19 @@ or no local mode at all.
 <!-- LIST:START -->
 ## Contents
 
-- [Inference Runtimes](#inference-runtimes) (15)
+- [Inference Runtimes](#inference-runtimes) (11)
 - [Desktop Chat Apps](#desktop-chat-apps) (3)
-- [Voice — Speech-to-Text](#voice-—-speech-to-text) (15)
-- [Voice — Text-to-Speech](#voice-—-text-to-speech) (6)
-- [Image Generation](#image-generation) (7)
-- [Video Generation](#video-generation) (2)
-- [Code Assistants](#code-assistants) (5)
-- [Local Agents](#local-agents) (5)
+- [Voice — Speech-to-Text](#voice-—-speech-to-text) (11)
+- [Voice — Text-to-Speech](#voice-—-text-to-speech) (4)
+- [Image Generation](#image-generation) (4)
+- [Video Generation](#video-generation) (1)
+- [Code Assistants](#code-assistants) (3)
+- [Local Agents](#local-agents) (2)
 - [Vector Databases](#vector-databases) (6)
 - [Embeddings](#embeddings) (3)
-- [Training & Fine-tuning](#training--fine-tuning) (5)
-- [Local Search & RAG](#local-search--rag) (5)
-- [Operating Systems Tuned for AI](#operating-systems-tuned-for-ai) (2)
-- [Hardware-Specific Runtimes](#hardware-specific-runtimes) (5)
-- [Translation](#translation) (1)
+- [Training & Fine-tuning](#training--fine-tuning) (4)
+- [Local Search & RAG](#local-search--rag) (6)
+- [Hardware-Specific Runtimes](#hardware-specific-runtimes) (4)
 
 <!-- The list below is generated from entries/*.yaml by scripts/gen_awesome_readme.py. Edit the YAML, not this section. -->
 
@@ -97,22 +94,11 @@ Engines that load LLMs, vision models, and other neural networks for inference o
   Polished desktop app for discovering, downloading and running local LLMs (llama.cpp and MLX engines), with an OpenAI-compatible server, the lms CLI and the headless llmster daemon. Free for personal and commercial use. Its sibling app Bionic is an agent with optional paid cloud models (account needed only for those).
 - **[LocalAI](https://localai.io)** — 🐧 🪟 🍎 🔓 🆓 🐹  
   Self-hosted, OpenAI-compatible inference server. Text, image, audio, embeddings — all on your machine.
-- **[Mistral.rs](https://github.com/EricLBuehler/mistral.rs)** — 🐧 🪟 🍎 🔓 🆓 🦀  
-  Rust LLM inference platform with quantization, vision, MoE, and speculative decoding.  
-  <sub>★ 7.9k · v0.9.5 (2026-10-19)</sub>
-- **[MLC LLM](https://llm.mlc.ai)** — 🐧 🪟 🍎 📱 🌐 🔓 🆓 🐍  
-  Compile-once, deploy-anywhere LLM runtime. Targets WebGPU, Vulkan, CUDA, Metal, iOS, and Android from a single source.
 - **[Ollama](https://ollama.com)** — 🐧 🪟 🍎 🔓 🆓 🐹  
   Single-binary server with a built-in model library. Pull, run, and swap models with one command.
-- **[RamaLama](https://github.com/containers/ramalama)** — 🐧 🍎 🔓 🆓 🐍  
-  Runs and serves models from Hugging Face, Ollama or OCI registries inside GPU-matched containers (Podman/Docker) running llama.cpp or vLLM, so the host needs no setup. Containers run with network access off. MIT.  
-  <sub>★ 3.1k · v0.26.0 (2026-11-04)</sub>
 - **[SGLang](https://github.com/sgl-project/sglang)** — 🐧 🍎 🔓 🆓 🐍  
   Fast serving framework for LLMs, VLMs and diffusion models (built-in SGLang Diffusion), with RadixAttention prefix caching and structured output. NVIDIA, AMD, Intel, TPU and Apple Silicon.  
   <sub>★ 39.5k · v1.0.0 (2026-12-04)</sub>
-- **[TextGen (text-generation-webui)](https://github.com/oobabooga/textgen)** — 🐧 🪟 🍎 🔓 🆓 🐍  
-  oobabooga's desktop app for local LLMs, renamed from text-generation-webui. llama.cpp, ExLlamaV3, Transformers and TensorRT-LLM backends; vision and tool-calling.  
-  <sub>★ 47.8k · v4.9 (2026-05-20)</sub>
 - **[vLLM](https://docs.vllm.ai)** — 🐧 🔓 🆓 🐍  
   High-throughput inference engine with PagedAttention. Designed for serving, not desktop chat — pair with Open WebUI or LiteLLM.
 
@@ -122,8 +108,8 @@ GUI applications wrapping a local runtime in a chat interface.
 
 - **[Anything LLM](https://anythingllm.com)** — 🐧 🪟 🍎 🔓 🆓 🟦  
   Workspace-style chat with built-in RAG. Works fully offline with a local LLM provider.
-- **[Msty Studio](https://msty.ai/products/studio/)** — 🐧 🪟 🍎 🔒 🆓 💰 🟦  
-  Desktop chat with branching conversations and parallel-model comparison; local engines (Ollama, llama.cpp, MLX) are in the free tier.
+- **[LibreChat](https://github.com/LibreChat-AI/LibreChat)** — 🆕 🐧 🪟 🍎 🌐 🔓 🆓 🟦  
+  Self-hosted chat platform for several people, with agents, MCP and shared projects. Connects local models next to cloud ones, so pick a local endpoint to stay offline.
 - **[Open WebUI](https://openwebui.com)** — 🐧 🪟 🍎 🌐 🔓 🆓 🐍  
   Self-hosted ChatGPT-style web UI. Pair with Ollama or any OpenAI-compatible local server. Source-available under the Open WebUI License (BSD-style plus a branding clause).
 
@@ -134,9 +120,6 @@ GUI applications wrapping a local runtime in a chat interface.
 - **[Buzz](https://github.com/chidiwilliams/buzz)** — 🐧 🪟 🍎 🔓 🆓 🐍  
   Desktop app that transcribes and translates audio offline with Whisper (whisper.cpp with Vulkan, CUDA, Apple Silicon). Handles live microphone input, files and folders, speaker identification, and exports TXT/SRT/VTT. MIT.  
   <sub>★ 23.3k · v1.4.5 (2026-08-23)</sub>
-- **[Dictámelo](https://github.com/sarrazola/dictamelo)** — 🪟 🍎 🔓 🆓 💰 🦀  
-  Hold-to-talk dictation into any text field, with local Whisper, Parakeet v3 and Canary models that work offline after one download, no account or API key. Cloud transcription and AI clean-up are optional extras, off the offline path.  
-  <sub>★ 10 · v1.0.2 (2026-11-17)</sub>
 - **[faster-whisper](https://github.com/SYSTRAN/faster-whisper)** — 🐧 🪟 🍎 🔓 🆓 🐍  
   Whisper reimplemented on CTranslate2, up to 4x faster than openai/whisper at the same accuracy with less memory, plus 8-bit quantisation on CPU and GPU. The engine under WhisperX and RealtimeSTT. MIT.  
   <sub>★ 27.3k · v1.2.1 (2025-10-31)</sub>
@@ -151,35 +134,21 @@ GUI applications wrapping a local runtime in a chat interface.
 - **[OpenAI Whisper](https://github.com/openai/whisper)** — 🐧 🪟 🍎 🔓 🆓 🐍  
   Reference Python implementation. Accurate but slower than the C++ ports; useful when you need the exact research behaviour.  
   <sub>★ 114.4k · v20250625 (2025-06-26)</sub>
-- **[RealtimeSTT](https://github.com/KoljaB/RealtimeSTT)** — 🐧 🪟 🍎 🔓 🆓 🐍  
-  Low-latency streaming wrapper around faster-whisper for live dictation pipelines.  
-  <sub>★ 10.3k · v1.2.0 (2026-11-11)</sub>
 - **[sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)** — 🐧 🪟 🍎 📱 🔓 🆓 ⚙️  
   Offline speech toolkit from the Next-gen Kaldi team, on onnxruntime with no internet: streaming and file STT, TTS, VAD, diarization, keyword spotting and speech enhancement on Linux, Windows, macOS, Android, iOS and Raspberry Pi. Apache-2.0.  
   <sub>★ 16.5k · v2.0.3 (2026-11-22)</sub>
 - **[VibeVoice](https://github.com/microsoft/VibeVoice)** — 🐧 🔓 🆓 🐍  
   Microsoft's MIT-licensed voice models: VibeVoice-ASR (long-form transcription with speaker labels, 50+ languages, streaming variant) and a realtime 0.5B TTS.  
   <sub>★ 57.7k · last push 2026-10-08</sub>
-- **[Vosk](https://alphacephei.com/vosk/)** — 🐧 🪟 🍎 📱 🔓 🆓 🐍  
-  Lightweight offline speech recognizer with 20+ language models. Real-time on CPU.
 - **[Whisper.cpp](https://github.com/ggml-org/whisper.cpp)** — 🐧 🪟 🍎 📱 🔓 🆓 ⚙️  
   C++ port of OpenAI Whisper with GGUF quantization. Runs on CPU, Metal, CUDA, Vulkan.  
   <sub>★ 56k · v1.9.6 (2026-11-23)</sub>
 - **[WhisperX](https://github.com/m-bain/whisperX)** — 🐧 🪟 🍎 🔓 🆓 🐍  
   faster-whisper plus forced alignment, voice-activity detection, and speaker diarization.  
   <sub>★ 26.6k · v3.8.6 (2026-05-25)</sub>
-- **[Yap MCP](https://github.com/founden-bot/yap-mcp)** — 🆕 🐧 🪟 🍎 🔓 🆓 🟦  
-  MCP server and CLI that transcribes local audio and video files on the CPU with NVIDIA Parakeet TDT v3 through sherpa-onnx, 25 European languages, no account or API key; offline after a one-time model download. An optional tool searches the closed-source, paid Yap app's local history. MIT.  
-  <sub>★ 0 · v1.0.0 (2026-10-18)</sub>
 
 ## Voice — Text-to-Speech
 
-- **[Chatterbox](https://github.com/resemble-ai/chatterbox)** — 🐧 🔓 🆓 🐍  
-  Resemble AI's MIT-licensed voice-cloning TTS family: Multilingual (0.5B), Turbo (350M, supports tags like [laugh]) and Nano (110M, CPU).  
-  <sub>★ 28.5k · v0.1.2 (2025-06-13)</sub>
-- **[Coqui TTS (idiap fork)](https://github.com/idiap/coqui-ai-TTS)** — 🐧 🪟 🍎 🔓 🆓 🐍  
-  The maintained fork of the Coqui TTS toolkit (the original repo is unmaintained). Multiple architectures (VITS, XTTS) and voice cloning. pip install coqui-tts.  
-  <sub>★ 2.4k · v0.28.0 (2026-10-19)</sub>
 - **[Kokoro](https://huggingface.co/hexgrad/Kokoro-82M)** — 🐧 🪟 🍎 🔓 🆓 🐍  
   Tiny 82M-param TTS model (Apache-2.0), surprisingly natural for the size and fine on low-end hardware. Run it with [Kokoro-FastAPI](https://github.com/remsky/Kokoro-FastAPI) (OpenAI-compatible server) or [kokoro-onnx](https://github.com/thewh1teagle/kokoro-onnx).
 - **[Kyutai Pocket TTS](https://github.com/kyutai-labs/pocket-tts)** — 🐧 🪟 🍎 🔓 🆓 🐍  
@@ -202,60 +171,33 @@ GUI applications wrapping a local runtime in a chat interface.
   <sub>★ 2k · 2.33.1 (2026-12-05)</sub>
 - **[InvokeAI](https://invoke.ai)** — 🐧 🪟 🍎 🔓 🆓 🐍  
   Pro-grade image-generation app with a layer-based canvas, inpainting and node workflows (FLUX, SDXL and more). Apache-2.0 and community-maintained since the founding team joined Adobe and the hosted service shut down (Oct 2025).
-- **[Mold](https://github.com/utensils/mold)** — 🐧 🍎 🪟 🔓 🆓 🦀  
-  CLI-native local image, video and 3D generation in Rust (Candle, CUDA/Metal), with an MCP server, for people, scripts and agents.  
-  <sub>★ 60 · v0.37.0 (2026-10-31)</sub>
-- **[Radiant Canvas (formerly Krealize)](https://radiantbeargames.com/radiant-canvas)** — 🍎 🔒 🆓 💰  
-  Native Mac image generator and editor running open models (FLUX.2 Klein, Krea 2, Qwen Image Edit, Z-Image and more) entirely on Apple silicon via MLX. No account, no telemetry. Closed source; free tier includes every model, PRO adds formats and advanced nodes. macOS 26.2+.
-- **[SD.Next](https://github.com/vladmandic/sdnext)** — 🐧 🪟 🍎 🔓 🆓 🐍  
-  All-in-one WebUI for image and video generation on Diffusers, with dozens of models, SDNQ quantisation and balanced offload for low VRAM. Runs on NVIDIA CUDA, AMD ROCm/ZLUDA, Intel Arc, OpenVINO, DirectML and Apple MPS.  
-  <sub>★ 7.4k · last push 2026-12-05</sub>
-- **[SwarmUI](https://github.com/mcmonkeyprojects/SwarmUI)** — 🐧 🪟 🍎 🔓 🆓  
-  Modular UI built on top of ComfyUI. User-friendly mode out of the box, full node-graph available when you need it.  
-  <sub>★ 4.9k · 0.9.8-Beta (2026-02-06)</sub>
+- **[Stability Matrix](https://github.com/LykosAI/StabilityMatrix)** — 🆕 🐧 🪟 🍎 🔓 🆓  
+  Installs and updates ComfyUI and other image UIs, and lets them share one models folder.
 
 ## Video Generation
 
-- **[ComfyUI + LTX Video](https://github.com/Comfy-Org/ComfyUI)** — 🐧 🪟 🍎 🔓 🆓 🐍  
-  ComfyUI nodes drive Lightricks LTX video models for text-to-video and image-to-video generation.  
-  <sub>★ 150.3k · v0.47.0 (2026-12-02)</sub>
 - **[WanGP](https://github.com/deepbeepmeep/WanGP)** — 🐧 🪟 🍎 source-available 🆓 🐍  
   Low-VRAM video, image and audio generator for consumer GPUs ("for the GPU Poor"), covering Wan 2.1/2.2, LTX-2, Hunyuan Video, Qwen Image, Z-Image, Flux and Qwen3 TTS in one web UI. Formerly Wan2GP.  
   <sub>★ 12.7k · manager-v0.1.22 (2026-12-01)</sub>
 
 ## Code Assistants
 
-- **[Aider](https://aider.chat)** — 🐧 🪟 🍎 🔓 🆓 🐍  
-  Terminal pair-programming. Bring-your-own-LLM via LiteLLM — run with Ollama or any OpenAI-compatible local endpoint.
-- **[Cline](https://github.com/cline/cline)** — 🐧 🪟 🍎 🔓 🆓 🟦  
-  Open-source coding agent for VS Code, JetBrains, the terminal and a desktop app, with human-in-the-loop approval and MCP support. Runs fully locally against Ollama, LM Studio or any OpenAI-compatible server. Apache-2.0.  
-  <sub>★ 72.1k · v4.1.28 (2026-11-26)</sub>
+- **[Kilo Code](https://kilo.ai/)** — 🆕 🐧 🪟 🍎 🔓 🆓 💰 🟦  
+  Open-source coding agent for VS Code, JetBrains and the terminal. Works with local models through Ollama or LM Studio; its own hosted models are optional.
 - **[Llama.vim](https://github.com/ggml-org/llama.vim)** — 🐧 🪟 🍎 🔓 🆓  
   Vim/Neovim plugin for fill-in-the-middle completions and instruction-based editing from a local llama.cpp server. No cloud.  
   <sub>★ 2.2k · v0.1.0 (2026-08-24)</sub>
-- **[Tabby](https://github.com/TabbyML/tabby)** — 🐧 🪟 🍎 🔓 🆓 🦀  
-  Self-hosted GitHub Copilot alternative: local model serving with completion, chat and IDE plugins, no DBMS or cloud needed. Development has slowed (last release v0.32.0, Jan 2026).  
-  <sub>★ 33.9k · v0.32.0 (2026-01-25)</sub>
-- **[twinny](https://github.com/twinnydotdev/twinny)** — 🐧 🪟 🍎 🔓 🆓 🟦  
-  VS Code assistant that stays on your network: autocomplete, chat, inline edit, code review and an experimental agent mode against Ollama, LM Studio or llama.cpp. MIT, no telemetry, no sign-in; an optional team gateway is paid above 5 seats.  
-  <sub>★ 3.7k · v4.0.20 (2026-09-22)</sub>
+- **[OpenCode](https://opencode.ai)** — 🆕 🐧 🪟 🍎 🔓 🆓  
+  MIT-licensed coding agent for the terminal and desktop. Finds local Ollama, LM Studio and vLLM servers by itself, so it can run fully on your own models; cloud providers are optional.
 
 ## Local Agents
 
-- **[Aider in /architect mode](https://aider.chat/docs/usage/modes.html)** — 🐧 🪟 🍎 🔓 🆓 🐍  
-  Aider's planning mode separates "decide" and "edit" steps; works well with strong local reasoning models.
 - **[goose](https://github.com/aaif-goose/goose)** — 🐧 🪟 🍎 🔓 🆓 🦀  
   General-purpose agent (desktop app, CLI and API) that runs on your machine, with 70+ MCP extensions. Use Ollama for a fully local setup. A Linux Foundation (Agentic AI Foundation) project, formerly block/goose. Apache-2.0.  
   <sub>★ 57.4k · v1.62.0 (2026-12-04)</sub>
-- **[Hyperconsciousness (hc)](https://github.com/louis030195/hyperconsciousness)** — 🐧 🪟 🍎 🔓 🆓 🦀  
-  Encrypted, append-only knowledge store for local agents (Rust CLI, MIT) with scoped, expiring grants over MCP/HTTP; no hosted service required, device sync optional. Developer alpha with no independent audit yet; installer builds auto-update from GitHub by default.  
-  <sub>★ 10 · last push 2026-11-30</sub>
 - **[Open Interpreter](https://github.com/openinterpreter/openinterpreter)** — 🐧 🪟 🍎 🔓 🆓 🦀  
   Rewritten in 2026 as a Rust coding agent (a fork of OpenAI's Codex) for open models. Fully local with --oss and Ollama or LM Studio as the provider.  
   <sub>★ 69k · rust-v0.0.70 (2026-12-04)</sub>
-- **[Tree Ring Memory](https://github.com/TerminallyLazy/Tree-Ring-Memory)** — 🐧 🍎 🔓 🆓 🦀  
-  Local-first memory for coding agents: a Rust CLI/TUI with project-scoped SQLite/FTS recall, audit and forgetting. No account, no cloud service.  
-  <sub>★ 24 · v0.15.13 (2026-09-15)</sub>
 
 ## Vector Databases
 
@@ -268,13 +210,13 @@ GUI applications wrapping a local runtime in a chat interface.
 - **[LanceDB](https://github.com/lancedb/lancedb)** — 🐧 🪟 🍎 🔓 🆓 🦀  
   Embedded vector database on the Lance columnar format. Runs in-process (Python, TypeScript, Rust) on local disk or object storage, with no server.  
   <sub>★ 12k · v0.42.1 (2026-11-30)</sub>
+- **[pgvector](https://github.com/pgvector/pgvector)** — 🆕 🐧 🪟 🍎 🔓 🆓 ⚙️  
+  Vector search inside PostgreSQL: exact and approximate nearest-neighbour search next to the rest of your data.
 - **[Qdrant](https://qdrant.tech)** — 🐧 🪟 🍎 🔓 🆓 🦀  
   High-performance vector DB. Self-host the open-source binary.
 - **[sqlite-vec](https://github.com/asg017/sqlite-vec)** — 🐧 🪟 🍎 🔓 🆓 ⚙️  
   Vector-search extension for SQLite that runs anywhere SQLite does (desktop, mobile, WASM), giving you a single-file local vector store. Pre-1.0 (alpha releases).  
   <sub>★ 8.3k · v0.1.9 (2026-03-31)</sub>
-- **[Weaviate](https://weaviate.io)** — 🐧 🪟 🍎 🔓 🆓 🐹  
-  Hybrid (vector + keyword) DB. Self-host the OSS distribution; cloud is optional.
 
 ## Embeddings
 
@@ -295,9 +237,6 @@ GUI applications wrapping a local runtime in a chat interface.
 - **[Axolotl](https://github.com/axolotl-ai-cloud/axolotl)** — 🐧 🔓 🆓 🐍  
   Config-driven fine-tuning framework. LoRA, QLoRA, full fine-tunes.  
   <sub>★ 12.8k · v0.21.1 (2026-10-27)</sub>
-- **[diffusion-pipe](https://github.com/tdrussell/diffusion-pipe)** — 🐧 🔓 🆓 🐍  
-  Pipeline-parallel trainer for diffusion models. Multi-GPU LoRA on large image / video models.  
-  <sub>★ 2k · last push 2026-11-19</sub>
 - **[MLX](https://github.com/ml-explore/mlx)** — 🍎 🐧 🔓 🆓 🐍  
   Apple's array/ML framework, native on Apple Silicon (unified memory, Metal), with CUDA and CPU backends on Linux. Train and infer without CUDA workarounds on M-series Macs.  
   <sub>★ 29.4k · v0.32.5 (2026-11-25)</sub>
@@ -306,11 +245,13 @@ GUI applications wrapping a local runtime in a chat interface.
 
 ## Local Search & RAG
 
-- **[Anything LLM](https://anythingllm.com)** — 🐧 🪟 🍎 🔓 🆓 🟦  
-  Self-hosted workspace tool with integrated RAG. Listed twice intentionally — strong both as a chat app and a RAG layer.
+- **[Docling](https://github.com/docling-project/docling)** — 🆕 🐧 🪟 🍎 🔓 🆓 🐍  
+  Turns PDF, Office, HTML, images and audio into clean Markdown or JSON for your RAG pipeline, with page layout, reading order and tables kept.
 - **[LlamaIndex](https://github.com/run-llama/llama_index)** — 🐧 🪟 🍎 🔓 🆓 🐍  
   Toolkit for building RAG pipelines. Works fully offline with local models + vector DBs.  
   <sub>★ 53.2k · v0.14.26 (2026-11-13)</sub>
+- **[Open Notebook](https://github.com/lfnovo/open-notebook)** — 🆕 🐧 🪟 🍎 🌐 🔓 🆓 🟦  
+  Self-hosted alternative to NotebookLM: collect sources, chat with them and turn them into podcasts. Fully local when paired with a local model provider.
 - **[PrivateGPT](https://github.com/zylon-ai/private-gpt)** — 🐧 🪟 🍎 🔓 🆓 🐍  
   Open-source API layer for private AI apps on local models: messages API, document ingestion, RAG with citations, tools and MCP. Does not run models itself; point it at Ollama, llama.cpp or vLLM. Built-in workbench UI at /ui.  
   <sub>★ 57.7k · v1.0.1 (2026-06-18)</sub>
@@ -320,15 +261,6 @@ GUI applications wrapping a local runtime in a chat interface.
 - **[Vane (formerly Perplexica)](https://github.com/ItzCrazyKns/Vane)** — 🐧 🪟 🍎 🔓 🆓 🟦  
   Privacy-focused AI answering engine that runs entirely on your own hardware: SearXNG search plus a local LLM via Ollama.  
   <sub>★ 38.4k · v1.12.2 (2026-04-10)</sub>
-
-## Operating Systems Tuned for AI
-
-The two distros that come ready for local AI out of the box. The full, ranked comparison lives in [awesome-linux-for-ai](https://github.com/BrethofAI/awesome-linux-for-ai).
-
-- **[CachyOS](https://cachyos.org)** — 🐧 🔓 🆓  
-  Arch-based desktop distro with a tuned kernel and recent NVIDIA / AMD drivers. Sane out-of-the-box for new GPUs (Blackwell, RDNA 4).
-- **[Pop!_OS](https://system76.com/pop)** — 🐧 🔓 🆓  
-  System76's Ubuntu-based distro (24.04 LTS, COSMIC desktop) with dedicated NVIDIA ISOs, x86-64 and ARM64, that ship the proprietary driver for plug-and-play GPU work.
 
 ## Hardware-Specific Runtimes
 
@@ -344,16 +276,6 @@ The two distros that come ready for local AI out of the box. The full, ranked co
 - **[OpenVINO](https://github.com/openvinotoolkit/openvino)** — 🐧 🪟 🍎 🔓 🆓 ⚙️  
   Intel's inference toolkit. CPU, iGPU, dGPU (Arc), and NPU support for Intel laptops.  
   <sub>★ 13.8k · 2026.5.0 (2026-11-30)</sub>
-- **[ROCm + llama.cpp HIP](https://github.com/ggml-org/llama.cpp)** — 🐧 🪟 🔓 🆓 ⚙️  
-  AMD GPU path for llama.cpp. Its HIP/ROCm backend ships prebuilt ROCm 10.0 binaries for Linux and Windows with every release; the Vulkan backend is the fallback for Radeon cards ROCm does not support.  
-  <sub>★ 138k · v1.1.1 (2026-12-04)</sub>
-
-## Translation
-
-Translators that run the model on your own device.
-
-- **[Earshot AI](https://earshot.chuchu1226.chatgpt.site/)** — 🆕 📱 🔒 💰  
-  iPhone app (iOS 17+) that translates speech, typed text, text in photos and TXT or text-based PDF files on the device with a bundled HY translation model, keeps the history on the phone and exports bilingual PDFs; compatible GGUF models can be imported. No account, subscription, in-app purchases or ads; the app is a one-time paid download from the [App Store](https://apps.apple.com/us/app/id6830550013). Speech recognition uses Apple's on-device language resources, which may need a download first, and it never falls back to a cloud recognizer. Not sold in the EU, UK, South Korea or mainland China. Closed source.
 
 <!-- LIST:END -->
 
@@ -366,11 +288,22 @@ Translators that run the model on your own device.
 
 ## Contributing
 
-Open an issue with the tool name, repo or homepage URL, the category it
-should land in, and one paragraph on why it's worth listing. Entries live
-as one YAML file each under `entries/`; this README is generated from them,
-so edit the YAML, not the list above. We do not list tools whose offline
-mode is gated behind a paid plan.
+A tool is here because we would tell a friend to look at it, and for no
+other reason. We leave out what is merely fine, and we take out what has been
+overtaken. Nobody can pay for a place.
+
+**You use something great that is missing?** Open an issue with its link and
+tell us what makes it a must-see. Mistakes and dead links are welcome as issues too.
+Entries live as one YAML file each under `entries/`; this README is
+generated from them. We do not list tools whose offline mode
+is gated behind a paid plan.
+
+**You made the tool?** This list is our own choice, so we don't take
+submissions from makers here. Your place is with our two sister projects,
+which are open to every working product: add it to
+[The Global Almanac](https://theglobalalmanac.com/), the catalog, and
+launch it on [Debut Week](https://debutweek.com/submit/), where new software
+starts every Monday.
 
 ## License
 

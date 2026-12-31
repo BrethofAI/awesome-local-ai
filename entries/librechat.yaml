@@ -1,0 +1,19 @@
+name: LibreChat
+slug: librechat
+url: https://github.com/LibreChat-AI/LibreChat
+category: desktop-chat-apps
+category_label: Desktop Chat Apps
+tagline: Self-hosted chat platform for several people, with agents, MCP and shared projects. Connects
+  local models next to cloud ones, so pick a local endpoint to stay offline.
+tags:
+- Linux
+- Windows
+- macOS
+- web
+- open source
+- free
+- TypeScript
+list: local-ai
+added: '2026-12-31'
+category_order: 1
+verified: '2026-12-31'

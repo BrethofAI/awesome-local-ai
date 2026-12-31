@@ -34,12 +34,11 @@ To be listed:
 - Source code or signed binaries — verifiable provenance.
 - A real artefact you can install today, not a "coming soon" page.
 
-New or small is fine: we don't turn a tool away for being young or
-little-known. Every entry is labelled honestly instead — 🆕 marks a
-listing from the last 60 days — and our weekly check removes anything that
-stops working or goes six months without a release, commit or merged PR.
-We decline only tools with nothing real to point at, misleading claims,
-or no local mode at all.
+And it has to be one of the best of its kind. We would rather leave a good
+tool out than fill the list; everything else has a place in
+[The Global Almanac](https://theglobalalmanac.com/). 🆕 marks a listing from
+the last 60 days, and our weekly check looks for links that died and
+projects that stopped.
 
 <!-- github-only -->
 ## Legend
