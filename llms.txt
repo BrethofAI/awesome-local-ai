@@ -12,8 +12,8 @@ The project is a maintained index of software for inference, voice, image genera
 - [Legend](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#legend): Explanation of icons indicating operating systems, source availability, pricing, programming languages, and recent listing status.
 - [Inference Runtimes](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#inference-runtimes): llama.cpp, vLLM, SGLang, ExLlamaV3.
 - [Desktop Chat Apps](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#desktop-chat-apps): LM Studio, Jan, Anything LLM.
-- [Voice — Speech-to-Text](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#voice-—-speech-to-text): Brethof Voice Pro, Buzz, faster-whisper, Handy, Moonshine, NVIDIA Parakeet TDT 0.6B v3, OpenAI Whisper, sherpa-onnx, VibeVoice, Whisper.cpp, WhisperX.
-- [Voice — Text-to-Speech](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#voice-—-text-to-speech): Fish Audio Drama 3, VoxCPM2, Kokoro, Kyutai Pocket TTS.
+- [Voice — Speech-to-Text](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#voice--speech-to-text): Brethof Voice Pro, Buzz, faster-whisper, Handy, Moonshine, NVIDIA Parakeet TDT 0.6B v3, OpenAI Whisper, sherpa-onnx, VibeVoice, Whisper.cpp, WhisperX.
+- [Voice — Text-to-Speech](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#voice--text-to-speech): Fish Audio Drama 3, VoxCPM2, Kokoro, Kyutai Pocket TTS.
 - [Image & Video Generation](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#image--video-generation): ComfyUI, WanGP, SwarmUI, Forge Neo, Krita AI Diffusion.
 - [Code Assistants](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#code-assistants): Kilo Code, Llama.vim, OpenCode.
 - [Local Agents](https://github.com/BrethofAI/awesome-local-ai/blob/main/README.md#local-agents): goose.

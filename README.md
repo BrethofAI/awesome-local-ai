@@ -54,8 +54,8 @@ the last 60 days. In each category the best one stands first.
 
 - [Inference Runtimes](#inference-runtimes) (4)
 - [Desktop Chat Apps](#desktop-chat-apps) (3)
-- [Voice — Speech-to-Text](#voice-—-speech-to-text) (11)
-- [Voice — Text-to-Speech](#voice-—-text-to-speech) (4)
+- [Voice — Speech-to-Text](#voice--speech-to-text) (11)
+- [Voice — Text-to-Speech](#voice--text-to-speech) (4)
 - [Image & Video Generation](#image--video-generation) (5)
 - [Code Assistants](#code-assistants) (3)
 - [Local Agents](#local-agents) (1)
