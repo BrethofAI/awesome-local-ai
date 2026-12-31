@@ -115,8 +115,8 @@ GUI applications wrapping a local runtime in a chat interface.
 
 ## Voice — Speech-to-Text
 
-- **[Brethof Voice Pro](https://brethof.ai/voice/)** — 🐧 🪟 🔒 💰  
-  Voice-to-text, translation and subtitles, all on your own computer: transcription in 30 languages plus 22 Chinese dialects (Qwen3-ASR 0.6B / 1.7B), offline translation across 38 languages (Hunyuan MT2), text / SRT / VTT subtitles whose timings survive translation, and a voice keyboard that types into any app — the transcript or its translation. Listens to the microphone, a file, or system audio; runs on CPU or any Vulkan 1.2+ GPU (NVIDIA, AMD, Intel). Voice training from your own corrections and an MCP server for agents come with a paid licence; 14-day trial. Network use is a licence check, an update check and the model downloads you start — no audio, no text. Disclosure: maintained by us.
+- **[Brethof Voice Pro](https://brethof.com/voice/)** — 🐧 🪟 🔒 💰  
+  Types what you say, or its translation, live into any app, and transcribes, translates and subtitles your recordings and videos, all on your own computer. Transcribes 30 languages (plus 22 Chinese dialects), translates into 102, keeps subtitle timings. Runs on any Vulkan 1.2+ graphics card or the CPU. Learns from your corrections and serves AI agents over MCP on a paid licence. Pay once; 14-day trial.
 - **[Buzz](https://github.com/chidiwilliams/buzz)** — 🐧 🪟 🍎 🔓 🆓 🐍  
   Desktop app that transcribes and translates audio offline with Whisper (whisper.cpp with Vulkan, CUDA, Apple Silicon). Handles live microphone input, files and folders, speaker identification, and exports TXT/SRT/VTT. MIT.  
   <sub>★ 23.7k · v1.4.5 (2026-08-23)</sub>
