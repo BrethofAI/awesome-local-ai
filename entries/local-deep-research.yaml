@@ -1,0 +1,18 @@
+name: Local Deep Research
+slug: local-deep-research
+url: https://github.com/LearningCircuit/local-deep-research
+category: local-search-rag
+category_label: Local Search & RAG
+category_order: 11
+tagline: Researches a question in many steps, on the web and in your own documents, and writes a report with sources. Works with local models through llama.cpp or Ollama. MIT.
+tags:
+- Linux
+- Windows
+- macOS
+- open source
+- free
+- Python
+added: '2027-01-02'
+verified: '2027-01-02'
+list: local-ai
+rank: 6

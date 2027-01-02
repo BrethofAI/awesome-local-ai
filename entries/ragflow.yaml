@@ -1,0 +1,18 @@
+name: RAGFlow
+slug: ragflow
+url: https://github.com/infiniflow/ragflow
+category: local-search-rag
+category_label: Local Search & RAG
+category_order: 11
+tagline: 'The best ready-made way to ask questions of your own messy documents: it reads tables, layouts and scans, and cites where each answer came from. Runs in Docker and wants plenty of memory. Apache-2.0.'
+tags:
+- Linux
+- Windows
+- macOS
+- open source
+- free
+- Python
+added: '2027-01-02'
+verified: '2027-01-02'
+list: local-ai
+rank: 1

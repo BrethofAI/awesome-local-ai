@@ -1,0 +1,18 @@
+name: MinerU
+slug: mineru
+url: https://github.com/opendatalab/MinerU
+category: local-search-rag
+category_label: Local Search & RAG
+category_order: 11
+tagline: Turns PDFs, scans and Office files into clean Markdown or JSON, and is the strongest at tables. Check the output for footers, which it can drop. Its own licence is Apache-2.0 with extra terms for very large companies and online services.
+tags:
+- Linux
+- Windows
+- macOS
+- source-available
+- free
+- Python
+added: '2027-01-02'
+verified: '2027-01-02'
+list: local-ai
+rank: 2

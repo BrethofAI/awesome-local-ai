@@ -1,0 +1,18 @@
+name: Cohere Transcribe 2
+slug: cohere-transcribe
+url: https://huggingface.co/CohereLabs/cohere-transcribe-2.0
+category: voice-speech-to-text
+category_label: Voice — Speech-to-Text
+category_order: 2
+tagline: 'The most accurate open speech-to-text model on the Open ASR Leaderboard: 4.97% word errors in English. It knows 14 languages; the smaller Nano version is made for speed. New in December 2026, so there is little experience with it yet. Apache-2.0.'
+tags:
+- Linux
+- Windows
+- macOS
+- open source
+- free
+- Python
+added: '2027-01-02'
+verified: '2027-01-02'
+list: local-ai
+rank: 1

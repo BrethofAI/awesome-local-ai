@@ -54,7 +54,7 @@ the last 60 days. In each category the best one stands first.
 
 - [Inference Runtimes](#inference-runtimes) (4)
 - [Desktop Chat Apps](#desktop-chat-apps) (3)
-- [Voice — Speech-to-Text](#voice--speech-to-text) (11)
+- [Voice — Speech-to-Text](#voice--speech-to-text) (8)
 - [Voice — Text-to-Speech](#voice--text-to-speech) (4)
 - [Image & Video Generation](#image--video-generation) (5)
 - [Code Assistants](#code-assistants) (3)
@@ -96,37 +96,27 @@ GUI applications wrapping a local runtime in a chat interface.
 
 ## Voice — Speech-to-Text
 
-- **[Brethof Voice Pro](https://brethof.com/voice/)** — 🐧 🪟 🔒 💰  
-  Types what you say, or its translation, live into any app, and transcribes, translates and subtitles your recordings and videos, all on your own computer. Transcribes 30 languages (plus 22 Chinese dialects), translates into 102, keeps subtitle timings. Runs on any Vulkan 1.2+ graphics card or the CPU. Learns from your corrections and serves AI agents over MCP on a paid licence. Pay once; 14-day trial.
-- **[Buzz](https://github.com/chidiwilliams/buzz)** — 🐧 🪟 🍎 🔓 🆓 🐍  
-  Desktop app that transcribes and translates audio offline with Whisper (whisper.cpp with Vulkan, CUDA, Apple Silicon). Handles live microphone input, files and folders, speaker identification, and exports TXT/SRT/VTT. MIT.  
-  <sub>★ 23.7k · v1.4.5 (2026-08-23)</sub>
+- **[Cohere Transcribe 2](https://huggingface.co/CohereLabs/cohere-transcribe-2.0)** — 🆕 🐧 🪟 🍎 🔓 🆓 🐍  
+  The most accurate open speech-to-text model on the Open ASR Leaderboard: 4.97% word errors in English. It knows 14 languages; the smaller Nano version is made for speed. New in December 2026, so there is little experience with it yet. Apache-2.0.
+- **[NVIDIA Parakeet TDT 0.6B v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3)** — 🐧 🪟 🍎 🔓 🆓 🐍  
+  Fast multilingual ASR model (CC-BY-4.0). Run it locally with [onnx-asr](https://github.com/istupakov/onnx-asr), [parakeet-mlx](https://github.com/senstella/parakeet-mlx) or NVIDIA NeMo.
+- **[Whisper.cpp](https://github.com/ggml-org/whisper.cpp)** — 🐧 🪟 🍎 📱 🔓 🆓 ⚙️  
+  C++ port of OpenAI Whisper with GGUF quantization. Runs on CPU, Metal, CUDA, Vulkan.  
+  <sub>★ 56.5k · v1.9.6 (2026-11-23)</sub>
 - **[faster-whisper](https://github.com/SYSTRAN/faster-whisper)** — 🐧 🪟 🍎 🔓 🆓 🐍  
   Whisper reimplemented on CTranslate2, up to 4x faster than openai/whisper at the same accuracy with less memory, plus 8-bit quantisation on CPU and GPU. The engine under WhisperX and RealtimeSTT. MIT.  
   <sub>★ 27.9k · v1.2.1 (2025-10-31)</sub>
 - **[Handy](https://github.com/cjpais/Handy)** — 🐧 🪟 🍎 🔓 🆓 🦀  
   Free, open-source push-to-talk dictation into any app, working completely offline with Whisper or Parakeet models.  
   <sub>★ 44.1k · v0.10.3 (2026-12-07)</sub>
-- **[Moonshine](https://github.com/moonshine-ai/moonshine)** — 🐧 🪟 🍎 📱 🔓 🆓 🐍  
-  Very low-latency streaming speech-to-text for on-device use; no account or API key. Code and default models MIT (legacy non-English models are non-commercial).  
-  <sub>★ 11.8k · v0.1.6 (2026-11-06)</sub>
-- **[NVIDIA Parakeet TDT 0.6B v3](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v3)** — 🐧 🪟 🍎 🔓 🆓 🐍  
-  Fast multilingual ASR model (CC-BY-4.0). Run it locally with [onnx-asr](https://github.com/istupakov/onnx-asr), [parakeet-mlx](https://github.com/senstella/parakeet-mlx) or NVIDIA NeMo.
-- **[OpenAI Whisper](https://github.com/openai/whisper)** — 🐧 🪟 🍎 🔓 🆓 🐍  
-  Reference Python implementation. Accurate but slower than the C++ ports; useful when you need the exact research behaviour.  
-  <sub>★ 116.3k · v20250625 (2025-06-26)</sub>
 - **[sherpa-onnx](https://github.com/k2-fsa/sherpa-onnx)** — 🐧 🪟 🍎 📱 🔓 🆓 ⚙️  
   Offline speech toolkit from the Next-gen Kaldi team, on onnxruntime with no internet: streaming and file STT, TTS, VAD, diarization, keyword spotting and speech enhancement on Linux, Windows, macOS, Android, iOS and Raspberry Pi. Apache-2.0.  
   <sub>★ 16.9k · nightly (2026-12-21)</sub>
 - **[VibeVoice](https://github.com/microsoft/VibeVoice)** — 🐧 🔓 🆓 🐍  
   Microsoft's MIT-licensed voice models: VibeVoice-ASR (long-form transcription with speaker labels, 50+ languages, streaming variant) and a realtime 0.5B TTS.  
   <sub>★ 57.9k · last push 2026-10-08</sub>
-- **[Whisper.cpp](https://github.com/ggml-org/whisper.cpp)** — 🐧 🪟 🍎 📱 🔓 🆓 ⚙️  
-  C++ port of OpenAI Whisper with GGUF quantization. Runs on CPU, Metal, CUDA, Vulkan.  
-  <sub>★ 56.5k · v1.9.6 (2026-11-23)</sub>
-- **[WhisperX](https://github.com/m-bain/whisperX)** — 🐧 🪟 🍎 🔓 🆓 🐍  
-  faster-whisper plus forced alignment, voice-activity detection, and speaker diarization.  
-  <sub>★ 27.2k · v3.8.6 (2026-05-25)</sub>
+- **[Brethof Voice Pro](https://brethof.com/voice/)** — 🐧 🪟 🔒 💰  
+  Types what you say, or its translation, live into any app, and transcribes, translates and subtitles your recordings and videos, all on your own computer. Transcribes 30 languages (plus 22 Chinese dialects), translates into 102, keeps subtitle timings. Runs on any Vulkan 1.2+ graphics card or the CPU. Learns from your corrections and serves AI agents over MCP on a paid licence. Pay once; 14-day trial.
 
 ## Voice — Text-to-Speech
 
@@ -160,13 +150,14 @@ GUI applications wrapping a local runtime in a chat interface.
 
 ## Code Assistants
 
-- **[Kilo Code](https://kilo.ai/)** — 🆕 🐧 🪟 🍎 🔓 🆓 💰 🟦  
-  Open-source coding agent for VS Code, JetBrains and the terminal. Works with local models through Ollama or LM Studio; its own hosted models are optional.
+- **[Cline](https://github.com/cline/cline)** — 🆕 🐧 🪟 🍎 🔓 🆓 🟦  
+  The coding agent for your editor (VS Code, JetBrains) that copes best with small local models. Point it at Ollama or LM Studio and nothing needs a cloud model. Apache-2.0.  
+  <sub>★ 72.4k · v4.1.30 (2026-12-16)</sub>
+- **[OpenCode](https://opencode.ai)** — 🆕 🐧 🪟 🍎 🔓 🆓  
+  MIT-licensed coding agent for the terminal and desktop. Finds local Ollama, LM Studio and vLLM servers by itself, so it can run fully on your own models; cloud providers are optional.
 - **[Llama.vim](https://github.com/ggml-org/llama.vim)** — 🐧 🪟 🍎 🔓 🆓  
   Vim/Neovim plugin for fill-in-the-middle completions and instruction-based editing from a local llama.cpp server. No cloud.  
   <sub>★ 2.2k · v0.1.0 (2026-08-24)</sub>
-- **[OpenCode](https://opencode.ai)** — 🆕 🐧 🪟 🍎 🔓 🆓  
-  MIT-licensed coding agent for the terminal and desktop. Finds local Ollama, LM Studio and vLLM servers by itself, so it can run fully on your own models; cloud providers are optional.
 
 ## Local Agents
 
@@ -213,22 +204,21 @@ GUI applications wrapping a local runtime in a chat interface.
 
 ## Local Search & RAG
 
-- **[Docling](https://github.com/docling-project/docling)** — 🆕 🐧 🪟 🍎 🔓 🆓 🐍  
-  Turns PDF, Office, HTML, images and audio into clean Markdown or JSON for your RAG pipeline, with page layout, reading order and tables kept.
-- **[LlamaIndex](https://github.com/run-llama/llama_index)** — 🐧 🪟 🍎 🔓 🆓 🐍  
-  Toolkit for building RAG pipelines. Works fully offline with local models + vector DBs.  
-  <sub>★ 53.4k · v0.14.26 (2026-11-13)</sub>
-- **[Open Notebook](https://github.com/lfnovo/open-notebook)** — 🆕 🐧 🪟 🍎 🌐 🔓 🆓 🟦  
-  Self-hosted alternative to NotebookLM: collect sources, chat with them and turn them into podcasts. Fully local when paired with a local model provider.
-- **[PrivateGPT](https://github.com/zylon-ai/private-gpt)** — 🐧 🪟 🍎 🔓 🆓 🐍  
-  Open-source API layer for private AI apps on local models: messages API, document ingestion, RAG with citations, tools and MCP. Does not run models itself; point it at Ollama, llama.cpp or vLLM. Built-in workbench UI at /ui.  
-  <sub>★ 57.7k · v1.0.1 (2026-06-18)</sub>
+- **[RAGFlow](https://github.com/infiniflow/ragflow)** — 🆕 🐧 🪟 🍎 🔓 🆓 🐍  
+  The best ready-made way to ask questions of your own messy documents: it reads tables, layouts and scans, and cites where each answer came from. Runs in Docker and wants plenty of memory. Apache-2.0.
+- **[MinerU](https://github.com/opendatalab/MinerU)** — 🆕 🐧 🪟 🍎 source-available 🆓 🐍  
+  Turns PDFs, scans and Office files into clean Markdown or JSON, and is the strongest at tables. Check the output for footers, which it can drop. Its own licence is Apache-2.0 with extra terms for very large companies and online services.
 - **[SearXNG](https://github.com/searxng/searxng)** — 🐧 🪟 🍎 🔓 🆓 🐍  
   Self-hosted meta-search engine. Pair with a local LLM for an offline Perplexity-style assistant.  
   <sub>★ 40.9k · last push 2026-12-26</sub>
+- **[LlamaIndex](https://github.com/run-llama/llama_index)** — 🐧 🪟 🍎 🔓 🆓 🐍  
+  Toolkit for building RAG pipelines. Works fully offline with local models + vector DBs.  
+  <sub>★ 53.4k · v0.14.26 (2026-11-13)</sub>
 - **[Vane (formerly Perplexica)](https://github.com/ItzCrazyKns/Vane)** — 🐧 🪟 🍎 🔓 🆓 🟦  
   Privacy-focused AI answering engine that runs entirely on your own hardware: SearXNG search plus a local LLM via Ollama.  
   <sub>★ 38.7k · v1.12.2 (2026-04-10)</sub>
+- **[Local Deep Research](https://github.com/LearningCircuit/local-deep-research)** — 🆕 🐧 🪟 🍎 🔓 🆓 🐍  
+  Researches a question in many steps, on the web and in your own documents, and writes a report with sources. Works with local models through llama.cpp or Ollama. MIT.
 
 ## Hardware-Specific Runtimes
 

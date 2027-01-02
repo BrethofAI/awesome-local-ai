@@ -1,0 +1,18 @@
+name: Cline
+slug: cline
+url: https://github.com/cline/cline
+category: code-assistants
+category_label: Code Assistants
+category_order: 6
+tagline: The coding agent for your editor (VS Code, JetBrains) that copes best with small local models. Point it at Ollama or LM Studio and nothing needs a cloud model. Apache-2.0.
+tags:
+- Linux
+- Windows
+- macOS
+- open source
+- free
+- TypeScript
+added: '2027-01-02'
+verified: '2027-01-02'
+list: local-ai
+rank: 1
